@@ -8,3 +8,6 @@ into `CORPUS.md`.
 
 ## Round ideas
 
+
+- Movie Numbers: multiple choice, every answer a number from or about films (dwarfs, Titanic's Oscars, 88 mph, Carry On films). Drafted for 2026-12-21, not used.
+- Real or Fake Film?: real or fake, teams say whether each title is a real film (Sharknado, Jack Frost 2: Revenge of the Mutant Killer Snowman) or made up. Drafted for 2026-12-21, not used.
