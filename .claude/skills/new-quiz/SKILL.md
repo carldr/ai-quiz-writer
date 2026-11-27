@@ -203,7 +203,11 @@ the user picks the theme.
    item's image. Act on each comment, such as "crop wider", and show the
    changed item again.
 5. Run Per round steps 4–9 on the kept items. A replaced item gets its own
-   candidates, and a review page with one theme and that one item.
+   candidates, numbered with the theme's next unused NN. Write a manifest for
+   it alone, `replacement-<theme-slug>-NN.json`, with one theme, that one item
+   and `needed` set to 1. Run
+   `ruby scripts/picture_review.rb quizzes/YYYY-MM-DD replacement-<theme-slug>-NN.json`.
+   It writes `replacement-<theme-slug>-NN.html` and keeps the full review page.
 6. Copy each chosen crop to `images/r1-NN.<ext>`, numbered in round order,
    to match the quiz file. Keep the candidates directory.
 

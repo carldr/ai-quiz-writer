@@ -20,15 +20,23 @@ require_relative "quiz"
 module PictureReviewPage
   ASSET_DIR = File.expand_path("../render", __dir__)
 
-  # Writes picture-review.html into candidates_dir and returns its path.
-  # Raises RenderError when the manifest is missing or invalid, or names a file
-  # that is not there.
-  def self.build(candidates_dir)
-    manifest = read_manifest(File.join(candidates_dir, "manifest.json"))
+  # Reads manifest_name in candidates_dir, writes the page beside it, and
+  # returns the page's path. The page for manifest.json is picture-review.html.
+  # The page for any other manifest takes that manifest's name, so a page for a
+  # replacement item does not overwrite the full review. Raises RenderError
+  # when the manifest is missing or invalid, or names a file that is not there.
+  def self.build(candidates_dir, manifest_name = "manifest.json")
+    manifest = read_manifest(File.join(candidates_dir, manifest_name))
     check_theme_slugs(manifest)
+    check_items_have_candidates(manifest)
     check_candidate_files(manifest, candidates_dir)
 
-    path = File.join(candidates_dir, "picture-review.html")
+    page_name = if manifest_name == "manifest.json"
+                  "picture-review.html"
+                else
+                  "#{File.basename(manifest_name, ".json")}.html"
+                end
+    path = File.join(candidates_dir, page_name)
     File.write(path, page_html(manifest))
     path
   end
@@ -49,6 +57,16 @@ module PictureReviewPage
     raise RenderError, "theme slug used more than once: #{repeated.join(", ")}" unless repeated.empty?
   end
 
+  # An item without candidates would copy a pick of "a" for a file that is not
+  # there.
+  def self.check_items_have_candidates(manifest)
+    empty = manifest.fetch("themes").flat_map do |theme|
+      theme.fetch("items").select { |item| item.fetch("candidates").empty? }
+                          .map { |item| "#{theme.fetch("slug")}-#{item.fetch("id")}" }
+    end
+    raise RenderError, "items without candidates: #{empty.join(", ")}" unless empty.empty?
+  end
+
   def self.check_candidate_files(manifest, candidates_dir)
     missing = manifest.fetch("themes").flat_map { |theme| theme.fetch("items") }
                       .flat_map { |item| item.fetch("candidates") }
@@ -57,10 +75,11 @@ module PictureReviewPage
     raise RenderError, "candidate files not found:\n#{missing.join("\n")}" unless missing.empty?
   end
 
-  # A "</" in the data would end the script element early, so the JSON writes
-  # it as "<\/", which JavaScript reads as the same two characters.
+  # A "<" in the data can end the script element early, as in "</script>" or
+  # "<!--<script>". The JSON therefore writes every "<" as "<", which
+  # JavaScript reads as the same character.
   def self.page_html(manifest)
-    data = JSON.generate(manifest).gsub("</", "<\\/")
+    data = JSON.generate(manifest).gsub("<", "\\u003c")
     <<~HTML
       <!DOCTYPE html>
       <html><head><meta charset="utf-8"><title>Picture review</title>

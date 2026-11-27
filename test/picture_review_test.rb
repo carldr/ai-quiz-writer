@@ -73,8 +73,54 @@ class PictureReviewPageTest < Minitest::Test
     with_candidates_copy do |dir|
       html = File.read(PictureReviewPage.build(dir))
       assert_equal html.scan("<script>").size, html.scan("</script>").size
-      assert_includes html, "<\\/script>"
+      assert_includes html, "\\u003c/script>"
     end
+  end
+
+  # An HTML comment opener followed by a script tag changes how the browser
+  # finds the end of the data's script element.
+  def test_page_in_chrome_survives_a_comment_and_script_tag_in_an_answer
+    skip "no Chrome at #{Cli::CHROME}" unless File.exist?(Cli::CHROME)
+    with_candidates_copy do |dir|
+      edit_manifest(dir) { |manifest| manifest["themes"][0]["items"][1]["answer"] = "<!--<script> title" }
+      dom = chrome_dom(PictureReviewPage.build(dir))
+      assert_includes dom, "2 kept of 2 needed"
+    end
+  end
+
+  def test_item_without_candidates_is_an_error_naming_it
+    with_candidates_copy do |dir|
+      edit_manifest(dir) { |manifest| manifest["themes"][0]["items"][1]["candidates"] = [] }
+      error = assert_raises(RenderError) { PictureReviewPage.build(dir) }
+      assert_includes error.message, "film-02"
+    end
+  end
+
+  # A page for one replacement item must not overwrite the full review.
+  def test_build_from_another_manifest_writes_a_page_named_after_it
+    with_candidates_copy do |dir|
+      full_page = PictureReviewPage.build(dir)
+      full_page_text = File.read(full_page)
+      FileUtils.cp(File.join(dir, "manifest.json"), File.join(dir, "replacement-film-03.json"))
+      path = PictureReviewPage.build(dir, "replacement-film-03.json")
+      assert_equal File.join(dir, "replacement-film-03.html"), path
+      assert File.exist?(path)
+      assert_equal full_page_text, File.read(full_page)
+    end
+  end
+
+  def edit_manifest(dir)
+    manifest_path = File.join(dir, "manifest.json")
+    manifest = JSON.parse(File.read(manifest_path))
+    yield manifest
+    File.write(manifest_path, JSON.generate(manifest))
+  end
+
+  def chrome_dom(path)
+    dom, = Open3.capture2(Cli::CHROME, "--headless=new", "--allow-file-access-from-files",
+                          "--virtual-time-budget=3000", "--dump-dom", "file://#{path}",
+                          err: File::NULL)
+    dom
   end
 
   def test_page_in_chrome_shows_answers_and_default_choices
