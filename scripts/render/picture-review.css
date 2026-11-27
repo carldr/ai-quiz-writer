@@ -1,0 +1,149 @@
+/* Picture review page. The user picks a picture round's theme, items and
+   images here. The page is not a printed sheet, so it does not load
+   common.css; it copies only the picture-grid rules, so the preview has the
+   printed grid's shape. */
+
+.picture-review-body {
+  font-family: -apple-system, Helvetica, sans-serif;
+  margin: 0;
+  color: #222;
+}
+
+.theme-selector {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+}
+.theme-option {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.review-layout {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 24px;
+  padding: 16px 24px;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: 200px 1fr 150px;
+  gap: 12px;
+  align-items: start;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+.item-row-dropped {
+  opacity: 0.35;
+}
+.item-answer {
+  font-weight: 600;
+}
+.item-chance {
+  color: #666;
+  font-size: 13px;
+}
+
+.candidate-list {
+  display: flex;
+  gap: 8px;
+}
+.candidate {
+  position: relative;
+  width: 160px;
+  aspect-ratio: 4 / 3;
+  border: 3px solid transparent;
+  cursor: pointer;
+}
+.candidate-picked {
+  border-color: #0a7d2c;
+}
+.candidate-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.candidate-letter {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 12px;
+}
+
+.item-drop-button {
+  width: 100%;
+  margin-bottom: 4px;
+}
+.item-comment {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.preview {
+  position: sticky;
+  top: 70px;
+  align-self: start;
+}
+.preview-title {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+.preview-count {
+  margin: 6px 0;
+  font-size: 13px;
+}
+.preview-count-short {
+  color: #b00;
+}
+
+/* The printed grid, from common.css: three across, 4:3 cells. */
+.picture-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px 8px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #999;
+}
+.picture {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  border: 1px solid #333;
+}
+.picture-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.picture-number {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  padding: 0 4px;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 11px;
+}
+
+.choices-text {
+  width: 100%;
+  height: 160px;
+  box-sizing: border-box;
+  font-family: Menlo, monospace;
+  font-size: 11px;
+}
