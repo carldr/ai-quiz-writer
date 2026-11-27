@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Picture review</title>
+<style>/* Picture review page. The user picks a picture round's theme, items and
+   images here. The page is not a printed sheet, so it does not load
+   common.css; it copies only the picture-grid rules, so the preview has the
+   printed grid's shape. */
+
+.picture-review-body {
+  font-family: -apple-system, Helvetica, sans-serif;
+  margin: 0;
+  color: #222;
+}
+
+.theme-selector {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+}
+.theme-option {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.review-layout {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 24px;
+  padding: 16px 24px;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+.item-row-dropped {
+  opacity: 0.35;
+}
+.item-answer {
+  font-weight: 600;
+}
+.item-chance {
+  color: #666;
+  font-size: 13px;
+}
+
+.candidate-list {
+  display: flex;
+  gap: 8px;
+}
+.candidate {
+  position: relative;
+  width: 160px;
+  aspect-ratio: 4 / 3;
+  border: 3px solid transparent;
+  cursor: pointer;
+}
+.candidate-picked {
+  border-color: #0a7d2c;
+}
+.candidate-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.candidate-letter {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 12px;
+}
+
+.item-controls {
+  margin-top: 8px;
+}
+.item-drop-button {
+  width: 100%;
+  margin-bottom: 4px;
+}
+.item-comment {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.preview {
+  position: sticky;
+  top: 70px;
+  align-self: start;
+}
+.preview-title {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+.preview-count {
+  margin: 6px 0;
+  font-size: 13px;
+}
+.preview-count-short {
+  color: #b00;
+}
+
+/* The printed grid, from common.css: three across, 4:3 cells. */
+.picture-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px 8px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #999;
+}
+.picture {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  border: 1px solid #333;
+}
+.picture-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.picture-number {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  padding: 0 4px;
+  border-radius: 2px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 11px;
+}
+
+.choices-text {
+  width: 100%;
+  height: 160px;
+  box-sizing: border-box;
+  font-family: Menlo, monospace;
+  font-size: 11px;
+}
+</style></head>
+<body class="picture-review-body">
+<div class="theme-selector" id="theme-selector"><span>Round theme:</span></div>
+<div class="review-layout">
+  <div id="item-list"></div>
+  <div class="preview">
+    <h2 class="preview-title">Picture sheet with these picks</h2>
+    <div class="picture-grid" id="picture-grid"></div>
+    <div class="preview-count" id="preview-count"></div>
+    <button class="copy-button" id="copy-button">Copy choices</button>
+    <textarea class="choices-text" id="choices-text" readonly></textarea>
+  </div>
+</div>
+<script>const pictureReviewData = {"needed":15,"themes":[{"slug":"big-birthday","name":"The Big Birthday Round","items":[{"id":"01","answer":"Rocky (1976, 50th)","chance":95,"candidates":["big-birthday-01-a.jpg","big-birthday-01-b.jpg","big-birthday-01-c.jpg"]},{"id":"02","answer":"Shrek (2001, 25th)","chance":95,"candidates":["big-birthday-02-a.jpg","big-birthday-02-b.jpg","big-birthday-02-c.jpg"]},{"id":"03","answer":"Harry Potter and the Philosopher's Stone (2001, 25th)","chance":90,"candidates":["big-birthday-03-a.jpg","big-birthday-03-b.jpg","big-birthday-03-c.jpg"]},{"id":"04","answer":"Monsters, Inc. (2001, 25th)","chance":90,"candidates":["big-birthday-04-a.jpg","big-birthday-04-b.jpg","big-birthday-04-c.jpg"]},{"id":"05","answer":"Top Gun (1986, 40th)","chance":90,"candidates":["big-birthday-05-a.jpg","big-birthday-05-b.jpg","big-birthday-05-c.jpg"]},{"id":"06","answer":"Independence Day (1996, 30th)","chance":85,"candidates":["big-birthday-06-a.jpg","big-birthday-06-b.jpg","big-birthday-06-c.jpg"]},{"id":"07","answer":"Alice in Wonderland (1951, 75th)","chance":85,"candidates":["big-birthday-07-a.png","big-birthday-07-b.jpg","big-birthday-07-c.png"]},{"id":"08","answer":"Borat (2006, 20th)","chance":85,"candidates":["big-birthday-08-a.jpg","big-birthday-08-b.jpg","big-birthday-08-c.jpg"]},{"id":"09","answer":"Cars (2006, 20th)","chance":85,"candidates":["big-birthday-09-a.jpg","big-birthday-09-b.jpg","big-birthday-09-c.jpg"]},{"id":"10","answer":"Bridget Jones's Diary (2001, 25th)","chance":80,"candidates":["big-birthday-10-a.jpg","big-birthday-10-b.jpg","big-birthday-10-c.jpg"]},{"id":"11","answer":"101 Dalmatians (1996, 30th)","chance":80,"candidates":["big-birthday-11-a.jpg","big-birthday-11-b.jpg","big-birthday-11-c.jpg"]},{"id":"12","answer":"Moana (2016, 10th)","chance":80,"candidates":["big-birthday-12-a.jpg","big-birthday-12-b.jpg","big-birthday-12-c.jpg"]},{"id":"13","answer":"Legally Blonde (2001, 25th)","chance":80,"candidates":["big-birthday-13-a.jpg","big-birthday-13-b.jpg","big-birthday-13-c.jpg"]},{"id":"14","answer":"The Devil Wears Prada (2006, 20th)","chance":75,"candidates":["big-birthday-14-a.jpg","big-birthday-14-b.jpg","big-birthday-14-c.jpg"]},{"id":"15","answer":"Night at the Museum (2006, 20th)","chance":75,"candidates":["big-birthday-15-a.jpg","big-birthday-15-b.jpg","big-birthday-15-c.jpg"]},{"id":"16","answer":"La La Land (2016, 10th)","chance":70,"candidates":["big-birthday-16-a.jpg","big-birthday-16-b.jpg","big-birthday-16-c.jpg"]},{"id":"17","answer":"Crocodile Dundee (1986, 40th)","chance":70,"candidates":["big-birthday-17-a.jpg","big-birthday-17-b.jpg","big-birthday-17-c.jpg"]},{"id":"18","answer":"Ferris Bueller's Day Off (1986, 40th)","chance":60,"candidates":["big-birthday-18-a.jpg","big-birthday-18-b.jpg","big-birthday-18-c.jpg"]},{"id":"19","answer":"The Ten Commandments (1956, 70th)","chance":55,"candidates":["big-birthday-19-a.jpg","big-birthday-19-b.jpg","big-birthday-19-c.jpg"]},{"id":"20","answer":"It's a Wonderful Life (1946, 80th)","chance":60,"candidates":["big-birthday-20-a.jpg","big-birthday-20-b.jpg","big-birthday-20-c.jpg"]},{"id":"21","answer":"Modern Times (1936, 90th)","chance":45,"candidates":["big-birthday-21-a.jpg","big-birthday-21-b.jpg","big-birthday-21-c.jpg"]},{"id":"22","answer":"The Good, the Bad and the Ugly (1966, 60th)","chance":40,"candidates":["big-birthday-22-a.jpg","big-birthday-22-b.jpg","big-birthday-22-c.jpg"]}]},{"slug":"under-there","name":"Who's Under There?","items":[{"id":"01","answer":"Robin Williams (Mrs Doubtfire)","chance":95,"candidates":["under-there-01-a.jpg","under-there-01-b.jpg","under-there-01-c.jpg"]},{"id":"02","answer":"Jim Carrey (the Grinch)","chance":90,"candidates":["under-there-02-a.jpg","under-there-02-b.jpg","under-there-02-c.jpg"]},{"id":"03","answer":"Angelina Jolie (Maleficent)","chance":90,"candidates":["under-there-03-a.jpg","under-there-03-b.jpg","under-there-03-c.jpg"]},{"id":"04","answer":"Johnny Depp (Edward Scissorhands)","chance":85,"candidates":["under-there-04-a.jpg","under-there-04-b.jpg","under-there-04-c.jpg"]},{"id":"05","answer":"Meryl Streep (Thatcher, The Iron Lady)","chance":80,"candidates":["under-there-05-a.jpg","under-there-05-b.jpg","under-there-05-c.jpg"]},{"id":"06","answer":"Jack Nicholson (the Joker, Batman 1989)","chance":80,"candidates":["under-there-06-a.jpg","under-there-06-b.jpg","under-there-06-c.jpg"]},{"id":"07","answer":"Eddie Murphy (Sherman Klump, The Nutty Professor)","chance":75,"candidates":["under-there-07-a.jpg","under-there-07-b.jpg","under-there-07-c.jpg"]},{"id":"08","answer":"Danny DeVito (the Penguin, Batman Returns)","chance":70,"candidates":["under-there-08-a.jpg","under-there-08-b.jpg","under-there-08-c.jpg"]},{"id":"09","answer":"Helena Bonham Carter (the Red Queen)","chance":65,"candidates":["under-there-09-a.jpg","under-there-09-b.jpg","under-there-09-c.jpg"]},{"id":"10","answer":"Rami Malek (Freddie Mercury, Bohemian Rhapsody)","chance":65,"candidates":["under-there-10-a.jpg","under-there-10-b.jpg","under-there-10-c.jpg"]},{"id":"11","answer":"Glenn Close (Cruella, 101 Dalmatians)","chance":60,"candidates":["under-there-11-a.jpg","under-there-11-b.jpg","under-there-11-c.jpg"]},{"id":"12","answer":"Emma Thompson (Nanny McPhee)","chance":55,"candidates":["under-there-12-a.jpg","under-there-12-b.jpg","under-there-12-c.jpg"]},{"id":"13","answer":"Bette Midler (Winifred, Hocus Pocus)","chance":50,"candidates":["under-there-13-a.jpg","under-there-13-b.jpg","under-there-13-c.jpg"]},{"id":"14","answer":"Gary Oldman (Churchill, Darkest Hour)","chance":45,"candidates":["under-there-14-a.jpg","under-there-14-b.jpg","under-there-14-c.jpg"]},{"id":"15","answer":"Mike Myers (Fat Bastard, Austin Powers)","chance":40,"candidates":["under-there-15-a.jpg","under-there-15-b.jpg","under-there-15-c.jpg"]},{"id":"16","answer":"Tom Cruise (Les Grossman, Tropic Thunder)","chance":35,"candidates":["under-there-16-a.jpg","under-there-16-b.jpg","under-there-16-c.jpg"]},{"id":"17","answer":"Anne Hathaway (Grand High Witch, The Witches)","chance":30,"candidates":["under-there-17-a.jpg","under-there-17-b.jpg","under-there-17-c.jpg"]},{"id":"18","answer":"Will Smith (the Genie, Aladdin 2019)","chance":85,"candidates":["under-there-18-a.jpg","under-there-18-b.jpg","under-there-18-c.jpg"]},{"id":"19","answer":"Colin Farrell (the Penguin, The Batman)","chance":15,"candidates":["under-there-19-a.jpg","under-there-19-b.jpg","under-there-19-c.jpg"]},{"id":"20","answer":"Dustin Hoffman (Tootsie)","chance":50,"candidates":["under-there-20-a.jpg","under-there-20-b.jpg","under-there-20-c.jpg"]}]}]};</script>
+<script>// The picture review page's behaviour. scripts/lib/picture_review_page.rb
+// defines pictureReviewData before this script runs. Every value from the data
+// goes into the page through textContent or an attribute, never through
+// innerHTML, so an answer with "<" or "&" shows as typed.
+
+const candidateLetters = "abcdefghijklmnopqrstuvwxyz";
+
+// The user's choices: theme slug, then item id, then the pick. Picks in one
+// theme are kept when the user switches to another.
+const choicesByTheme = {};
+let selectedThemeSlug = pictureReviewData.themes[0].slug;
+
+function itemChoice(themeSlug, itemId) {
+  choicesByTheme[themeSlug] ??= {};
+  return choicesByTheme[themeSlug][itemId] ??= { pickedIndex: 0, dropped: false, comment: "" };
+}
+
+function selectedTheme() {
+  return pictureReviewData.themes.find(theme => theme.slug === selectedThemeSlug);
+}
+
+function element(tagName, className, text) {
+  const node = document.createElement(tagName);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function renderThemeSelector() {
+  const selector = document.getElementById("theme-selector");
+  for (const theme of pictureReviewData.themes) {
+    const label = element("label", "theme-option");
+    const radio = element("input");
+    radio.type = "radio";
+    radio.name = "theme";
+    radio.checked = theme.slug === selectedThemeSlug;
+    radio.onchange = () => { selectedThemeSlug = theme.slug; renderItemList(); };
+    label.append(radio, " " + theme.name);
+    selector.append(label);
+  }
+}
+
+function renderItemList() {
+  const theme = selectedTheme();
+  const itemList = document.getElementById("item-list");
+  itemList.replaceChildren();
+  for (const item of theme.items) {
+    const choice = itemChoice(theme.slug, item.id);
+    const row = element("div", "item-row" + (choice.dropped ? " item-row-dropped" : ""));
+
+    const label = element("div");
+    label.append(element("div", "item-answer", `${item.id}. ${item.answer}`),
+                 element("div", "item-chance", `${item.chance}%`));
+
+    const candidateList = element("div", "candidate-list");
+    item.candidates.forEach((source, index) => {
+      const candidate = element("div", "candidate" + (index === choice.pickedIndex ? " candidate-picked" : ""));
+      const image = element("img", "candidate-image");
+      image.src = source;
+      candidate.append(image, element("span", "candidate-letter", candidateLetters[index]));
+      candidate.onclick = () => { choice.pickedIndex = index; renderItemList(); };
+      candidateList.append(candidate);
+    });
+
+    // The controls sit under the answer and chance, in the row's first column.
+    const controls = element("div", "item-controls");
+    const dropButton = element("button", "item-drop-button", choice.dropped ? "Keep" : "Drop");
+    dropButton.onclick = () => { choice.dropped = !choice.dropped; renderItemList(); };
+    const comment = element("input", "item-comment");
+    comment.placeholder = "comment";
+    comment.value = choice.comment;
+    // Only the preview and the text change, so the field keeps its focus.
+    comment.oninput = () => { choice.comment = comment.value; renderChoices(); };
+    controls.append(dropButton, comment);
+    label.append(controls);
+
+    row.append(label, candidateList);
+    itemList.append(row);
+  }
+  renderChoices();
+}
+
+function renderChoices() {
+  const theme = selectedTheme();
+  const keptItems = theme.items.filter(item => !itemChoice(theme.slug, item.id).dropped);
+
+  const grid = document.getElementById("picture-grid");
+  grid.replaceChildren(...keptItems.map((item, index) => {
+    const cell = element("figure", "picture");
+    const image = element("img", "picture-image");
+    image.src = item.candidates[itemChoice(theme.slug, item.id).pickedIndex];
+    cell.append(image, element("span", "picture-number", String(index + 1)));
+    return cell;
+  }));
+
+  const count = document.getElementById("preview-count");
+  count.textContent = `${keptItems.length} kept of ${pictureReviewData.needed} needed`;
+  // Items kept beyond the number needed are spares, so only too few is marked.
+  count.className = "preview-count" + (keptItems.length < pictureReviewData.needed ? " preview-count-short" : "");
+
+  const lines = [`Theme: ${theme.name}`];
+  for (const item of theme.items) {
+    const choice = itemChoice(theme.slug, item.id);
+    let line = `${theme.slug}-${item.id} ${item.answer}: ${choice.dropped ? "drop" : candidateLetters[choice.pickedIndex]}`;
+    if (choice.comment) line += ` — ${choice.comment}`;
+    lines.push(line);
+  }
+  // textContent sets the read-only box's value and also shows in a DOM dump.
+  document.getElementById("choices-text").textContent = lines.join("\n");
+}
+
+document.getElementById("copy-button").onclick = async () => {
+  const text = document.getElementById("choices-text");
+  try {
+    await navigator.clipboard.writeText(text.value);
+  } catch {
+    text.select();
+    document.execCommand("copy");
+  }
+};
+
+renderThemeSelector();
+renderItemList();
+</script>
+</body></html>
