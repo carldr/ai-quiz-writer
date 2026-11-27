@@ -62,7 +62,8 @@ function renderItemList() {
       candidateList.append(candidate);
     });
 
-    const controls = element("div");
+    // The controls sit under the answer and chance, in the row's first column.
+    const controls = element("div", "item-controls");
     const dropButton = element("button", "item-drop-button", choice.dropped ? "Keep" : "Drop");
     dropButton.onclick = () => { choice.dropped = !choice.dropped; renderItemList(); };
     const comment = element("input", "item-comment");
@@ -71,8 +72,9 @@ function renderItemList() {
     // Only the preview and the text change, so the field keeps its focus.
     comment.oninput = () => { choice.comment = comment.value; renderChoices(); };
     controls.append(dropButton, comment);
+    label.append(controls);
 
-    row.append(label, candidateList, controls);
+    row.append(label, candidateList);
     itemList.append(row);
   }
   renderChoices();

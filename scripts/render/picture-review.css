@@ -34,7 +34,7 @@
 
 .item-row {
   display: grid;
-  grid-template-columns: 200px 1fr 150px;
+  grid-template-columns: 200px 1fr;
   gap: 12px;
   align-items: start;
   padding: 10px 0;
@@ -82,6 +82,9 @@
   font-size: 12px;
 }
 
+.item-controls {
+  margin-top: 8px;
+}
 .item-drop-button {
   width: 100%;
   margin-bottom: 4px;
