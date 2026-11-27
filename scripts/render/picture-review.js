@@ -93,7 +93,8 @@ function renderChoices() {
 
   const count = document.getElementById("preview-count");
   count.textContent = `${keptItems.length} kept of ${pictureReviewData.needed} needed`;
-  count.className = "preview-count" + (keptItems.length === pictureReviewData.needed ? "" : " preview-count-short");
+  // Items kept beyond the number needed are spares, so only too few is marked.
+  count.className = "preview-count" + (keptItems.length < pictureReviewData.needed ? " preview-count-short" : "");
 
   const lines = [`Theme: ${theme.name}`];
   for (const item of theme.items) {

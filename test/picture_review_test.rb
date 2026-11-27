@@ -88,6 +88,17 @@ class PictureReviewPageTest < Minitest::Test
     end
   end
 
+  # Items kept beyond the number needed are spares, so the count is red only
+  # when too few are kept.
+  def test_page_in_chrome_marks_the_count_short_only_below_needed
+    skip "no Chrome at #{Cli::CHROME}" unless File.exist?(Cli::CHROME)
+    with_candidates_copy do |dir|
+      edit_manifest(dir) { |manifest| manifest["needed"] = 1 }
+      dom = chrome_dom(PictureReviewPage.build(dir))
+      assert_includes dom, %(<div class="preview-count" id="preview-count">2 kept of 1 needed</div>)
+    end
+  end
+
   def test_item_without_candidates_is_an_error_naming_it
     with_candidates_copy do |dir|
       edit_manifest(dir) { |manifest| manifest["themes"][0]["items"][1]["candidates"] = [] }

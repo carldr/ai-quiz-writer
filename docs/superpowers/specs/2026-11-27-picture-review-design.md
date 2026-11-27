@@ -69,7 +69,7 @@ Matches the mockup approved on 2026-11-27.
   by default. A Drop/Keep button and a comment field.
 - A sticky panel on the right: the picture sheet with the current picks, in the
   printed 3-across grid of 4:3 cells, numbered in order. Below it, "N kept of
-  15 needed", red until N is 15.
+  15 needed", red while N is below 15. Items kept beyond 15 are spares.
 - A Copy choices button, and the same text in a read-only box in case the
   clipboard fails. The text is the theme line, then one line per item of the
   selected theme:
