@@ -114,10 +114,13 @@ rather than caught out. Drop the question.
 2. Start a sub-agent per picked theme, in parallel, each generating example
    questions for its theme. Give each sub-agent ROUND-HISTORY.md to read for
    tone and to avoid recent overlaps, and the Difficulty section to pitch its
-   questions against. For a picture round, the examples
-   describe what the pictures could be; no images are fetched at this stage.
+   questions against. For a picture round, each sub-agent returns about 20
+   items, each with its answer, its estimated chance and the picture it
+   needs. Then fetch the pictures, as the Picture round section says, before
+   step 3.
 3. Present the example questions for every picked theme. The user picks the final
-   theme.
+   theme. For a picture round, the user picks the theme, the items and the
+   images on the picture review page.
 4. Start a sub-agent to review the chosen theme's questions, then offer the
    sub-agent's improvements or changes to the user. Give it the Difficulty
    section; it rates each question's chance of being answered by an average
@@ -163,14 +166,13 @@ rather than caught out. Drop the question.
 
 ## Picture round
 
-After the 15 items are approved:
+The user judges a picture round from the images that will print. Fetch them
+after Per round step 2, for every theme the user picked to explore, before
+the user picks the theme.
 
-1. Images on the picture sheet are 4/3, so prefer images that are approximately that aspect ratio, or ensure that if cropped to 4/3, the subject remains identifable.
-1. Fetch 2–3 candidate images per item into quizzes/YYYY-MM-DD/images/ as
-   candidate-NN-a.jpg/png (keep each image's real extension), candidate-NN-b..., ...
-   Dispatch the fetching to sub-agents one at a time, one item each,
-   starting the next only when the last has reported. Any source will do.
-   Tell each sub-agent:
+1. Fetch 2–3 candidate images per item into
+   `quizzes/YYYY-MM-DD/images/candidates/`. Start one sub-agent per item, up
+   to 5 at once. Tell each sub-agent:
    - Use whatever source gives a good image. curl_chrome150 passes most bot
      checks, and an archived copy of a page often works where a site blocks
      direct requests.
@@ -178,15 +180,32 @@ After the 15 items are approved:
      than give up.
    - Check every download with the file command, and look at it to confirm
      it shows the right subject, alone, with no captions, text or logos.
+   - Prefer an image close to 4:3, the shape of the printed grid cell.
+   - Save each download as `<theme-slug>-NN-<letter>.original.<ext>`, with
+     the image's real extension, and keep it.
+   - Save a 4:3 crop of it beside it as `<theme-slug>-NN-<letter>.<ext>`.
+     The renderer cuts off any part of an image outside 4:3, so place the
+     crop over the feature that identifies the subject, such as a face or a
+     logo, wherever it sits in the image. Keep any other clues needed to
+     identify it inside the crop. Crop with sips when the edges are only
+     background. Pad with white when content reaches the edges, as it does
+     in a logo or a flag.
+   - Look at each crop and confirm that the subject is still identifiable.
    - Report each file's pixel size and source.
-2. Write quizzes/YYYY-MM-DD/images/contact-sheet.html showing all candidates
-   with their filenames; tell the user to open it and pick.
-3. Copy each pick to the final name r1-NN.png/jpg matching the quiz file. Keep
-   the candidates that were not picked, and keep the contact sheet.
-4. Re-aspect each final image to 4:3, the shape of the rendered grid cell.
-   The renderer cuts off any part of an image outside that shape, so place the crop over the feature that identifies the subject, such as a face or a logo, wherever it sits in the image rather than at the image's centre. Keep any other clues needed to identify it inside the crop. Crop with
-   sips when the edges are only background; pad with white when content
-   reaches the edges, as it does in a logo or a flag.
+2. Write `candidates/manifest.json`: the number of items the round needs,
+   the themes, each theme's items with their answers and estimated chances,
+   and each item's cropped candidates. The format is in
+   `scripts/lib/picture_review_page.rb`.
+3. Run `ruby scripts/picture_review.rb quizzes/YYYY-MM-DD`. Open the page it
+   prints with `open -a "Google Chrome" <path>`. Tell the user to pick a
+   theme, the items and their images, and to paste the copied choices.
+4. Act on the pasted choices. They set the theme, the items kept and each
+   item's image. Act on each comment, such as "crop wider", and show the
+   changed item again.
+5. Run Per round steps 4–9 on the kept items. A replaced item gets its own
+   candidates, and a review page with one theme and that one item.
+6. Copy each chosen crop to `images/r1-NN.<ext>`, numbered in round order,
+   to match the quiz file. Keep the candidates directory.
 
 Image rights are not a concern.
 
