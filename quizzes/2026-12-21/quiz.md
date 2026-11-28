@@ -1,6 +1,6 @@
 # Pub Quiz — 2026-12-21
 
-Total: / 85
+Total: / 100
 
 ## Round 1: Who's Under There? (/ 15)
 
@@ -65,3 +65,27 @@ Format: open
 13. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
 14. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson**
 15. Which actor plays several roles in The Polar Express, including the conductor? — **Tom Hanks**
+
+## Round 4: Badly Explained Plots (/ 15)
+
+Format: open
+
+```
+Each plot is described badly, but truthfully. Name the film.
+```
+
+1. A widowed father travels all the way to Sydney to help his son at the dentist. — **Finding Nemo**
+2. A TV weatherman gets stuck in a small Pennsylvania town and becomes very good at the piano. — **Groundhog Day**
+3. A grumpy loner's peace is ruined when the local ruler dumps a crowd of strangers on his land. — **Shrek**
+4. A new business has a bad opening weekend when a visiting lawyer is attacked in the toilets. — **Jurassic Park**
+5. A waitress called Sarah hears on the news that two other women with her name have been killed. — **The Terminator**
+6. A family takes in a lodger who floods the bathroom, and a museum worker wants to stuff him. — **Paddington**
+7. A poor boy's grandfather, who hasn't left his bed in twenty years, suddenly gets up and dances. — **Willy Wonka & the Chocolate Factory (accept Charlie and the Chocolate Factory)**
+8. A young man who wants nothing to do with his family's business ends up running it after his father is shot. — **The Godfather**
+9. A woman with flat feet travels to Los Angeles to visit the company that made her. — **Barbie**
+10. A farm boy's aunt and uncle buy two second-hand robots, and an old hermit tells him his father was a knight. — **Star Wars (accept A New Hope)**
+11. A bar owner gives up the love of his life by putting her and her husband on a plane. — **Casablanca**
+12. A girl gets engaged to a man she has only just met, and her sister's reaction ruins the summer. — **Frozen**
+13. A man leaves Christmas dinner early for a work trip, and gets home four years later. — **Cast Away**
+14. Two male musicians on the run from gangsters join a girls' band in Florida, and one of them gets engaged to a millionaire. — **Some Like It Hot**
+15. A woman's husband tells her he doesn't care, and she decides to think about it tomorrow. — **Gone with the Wind**
