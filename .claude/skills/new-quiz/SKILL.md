@@ -152,6 +152,19 @@ rather than caught out. Drop the question.
    review, whenever a question is changed, suggested, queried or clarified,
    repeat that question and its answer in full, never by number or
    description alone.
+
+   The user cannot hold a whole round in mind, and rereading settled
+   questions wastes their time. Keep each question either settled or open:
+   - A question is settled when the user accepts it, changes it to their
+     own wording, or picks one of the versions offered.
+   - At each turn, show the open questions in full, with their numbers and
+     chances. Do not show settled questions again.
+   - Under the list, give one line with the settled count and the
+     round's expected average, such as "8 settled; round average 52%".
+   - When the user asks to see a question or a list, show it exactly as it
+     stands. Do not rewrite it, and do not offer new versions unasked.
+   - Show the whole round again only when the user asks for it, and at
+     approval.
 9. Once the user approves the round, start a fresh sub-agent to verify the final
    text of every question, from the round as it now reads rather than as it was
    drafted. The sub-agent in step 4 reviewed an earlier version of the round,
