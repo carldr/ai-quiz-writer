@@ -134,10 +134,11 @@ rather than caught out. Drop the question.
 5. Draft the full round in the quiz file format (see docs/quiz-format.md).
    Where an answer is surprising or has an interesting story behind it, add
    a bracketed note of trivia for the quizmaster to read out with the
-   answer. Most answers need none. A note must explain or deepen the answer
-   itself: why it is right, or what is surprising about it. A fact about the
-   person or film that does not touch the answer, such as an actor's early
-   career, does not qualify. For example: "George Harrison (he
+   answer. Most answers need none. A note must be about what the question
+   asks: "Which Beatle mortgaged his house to produce Life of Brian?" earns a
+   note on how he came to fund it. A fact about the person or film that has
+   nothing to do with the question, such as an actor's early career or where
+   their stage name came from, does not qualify. For example: "George Harrison (he
    set up HandMade Films to make it after EMI pulled out; Eric Idle called it
    'the most expensive cinema ticket ever issued')". Verify the trivia with
    the answer in step 6. Never put a clue to the answer in the question
