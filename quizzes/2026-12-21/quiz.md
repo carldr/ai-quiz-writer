@@ -114,7 +114,12 @@ Each of these films has Auld Lang Syne played in it at some point. Name them.
 Format: open
 
 ```
-Each question has two (or three) clues to films or film people. The answers overlap into one phrase: the end of one is the start of the next. One point for the full smash.
+Each question has two or three clues to films or film people. The answers overlap into one phrase: the end of one is the start of the next. For example:
+
+Julia Roberts film / Helen Mirren art-theft film? Pretty Woman in Gold
+Tom Cruise road-trip film / 2013 Superman film? Rain Man of Steel
+
+One point for the full smash.
 ```
 
 1. Disney lion film / Giant ape film? — **The Lion King Kong**
