@@ -113,3 +113,23 @@ Each question has two (or three) clues to films or film people. The answers over
 13. Bond film / Coen brothers film? — **Dr. No Country for Old Men**
 14. Calamity Jane star / NASCAR film? — **Doris Days of Thunder**
 15. Nicolas Cage film / Harrison Ford film / Nurse Ratched film? — **Con Air Force One Flew Over the Cuckoo's Nest**
+
+## Round 6: Film General Knowledge (/ 15)
+
+Format: open
+
+1. Which sci-fi sequel, starring Timothée Chalamet and Zendaya, opened in UK cinemas on Friday? — **Dune: Part Three (accept Dune)**
+2. Which film has the line "Life is like a box of chocolates"? — **Forrest Gump**
+3. Snow White and the Seven Dwarfs premiered 89 years ago today. Which dwarf is the only one without a beard? — **Dopey**
+4. Which actor was named the new James Bond in November? — **Robert Pattinson**
+5. Which actress has won the most Oscars for acting? — **Katharine Hepburn (4; Meryl Streep has 3)**
+6. The 1984 film of A Christmas Carol, starring George C. Scott, was filmed in which Shropshire town? — **Shrewsbury**
+7. What was the first full-length film made entirely by computer animation? — **Toy Story**
+8. Who plays the villain Doctor Doom in Avengers: Doomsday, released in UK cinemas last Wednesday? — **Robert Downey Jr**
+9. Who died 60 years ago last week, having won more Oscars than any other person? — **Walt Disney (26)**
+10. Which actor was first cast as Indiana Jones but couldn't get out of a TV contract? — **Tom Selleck (the show was Magnum, P.I.; Harrison Ford got the part)**
+11. Which Beatle mortgaged his house to produce Monty Python's Life of Brian? — **George Harrison (he set up HandMade Films to make it after EMI pulled out; Eric Idle called it "the most expensive cinema ticket ever issued"; he also has a cameo as Mr Papadopoulos)**
+12. What is the name of the stock scream sound effect heard in over 400 films and TV shows since the 1950s? — **The Wilhelm scream (heard in every original Star Wars film, Raiders of the Lost Ark, Toy Story, The Two Towers, Reservoir Dogs, Batman Returns, Titanic and Doctor Who)**
+13. Which British film company opened its films with a man striking a giant gong? — **Rank (accept J. Arthur Rank)**
+14. What was the first feature-length film with synchronised spoken dialogue? — **The Jazz Singer**
+15. In The Greatest Showman, which actress mimes "Never Enough" while the voice heard is Loren Allred's? — **Rebecca Ferguson (Allred revealed herself as the voice on Britain's Got Talent in 2022)**
