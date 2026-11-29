@@ -506,6 +506,77 @@ Before reuse:
   songs is reused here.
 - Spare: A Whiter Shade of Pale, Procol Harum, the opening line (about 30%).
 
+### Movie Answer Smash
+
+Drafted for the 2026-12-21 quiz and not used there. Teams get two or three
+clues to films or film people, and the answers overlap into one phrase. Both
+halves of every smash are an exact film title or a film person. The user wants
+the answers to be funny or good to say aloud, some overlaps on part of a word,
+the first few easy enough to teach the round, and at most one three-way smash.
+
+Occasion: none.
+
+Every half and clue was checked by web search on 2026-11-29. Chances are
+estimates.
+
+Part-word overlaps:
+
+- Keanu Reeves film / Audrey Hepburn film? — **Point Breakfast at Tiffany's** (60%)
+- Russell Crowe film / 2005 animated fairy-tale film? — **Robin Hoodwinked** (50%; the title is "Hoodwinked!")
+- Julia Roberts film / Ron Howard film? — **Notting Hillbilly Elegy** (50%)
+- Coen brothers film / Rosamund Pike film? — **Fargone Girl** (65%)
+- Uncle Buck star / 1992 horror film? — **John Candyman** (50%)
+- Stallone film / Warren Beatty film? — **Rambonnie and Clyde** (55%; "Rambo" is the 2008 title)
+- Tim Burton film / Cornish sea-shanty film? — **Big Fisherman's Friends** (50%)
+- Sean Connery Bond film / Ana de Armas film? — **Thunderballerina** (55%)
+- Pierce Brosnan film / Kubrick's last film? — **GoldenEyes Wide Shut** (60%)
+- Adele Bond film / Michael Douglas film? — **Skyfalling Down** (50%)
+- Hobbit actor / Zombieland star? — **Elijah Woody Harrelson** (60%)
+- Hitchcock film / Juliette Binoche film? — **Psychocolat** (55%; the user found it very hard to say aloud)
+
+Whole-word overlaps:
+
+- Tony Stark film / Superman film? — **Iron Man of Steel** (85%)
+- Simon Pegg film / Ethan Hawke film? — **Shaun of the Dead Poets Society** (65%)
+- Marvel film / Hugh Grant film? — **Fantastic Four Weddings and a Funeral** (55%; refuse "Iron Man 2 Weeks Notice")
+- Disney film / Grand Budapest Hotel star? — **Wreck-It Ralph Fiennes** (55%)
+- John Landis film / Gerard Butler film? — **An American Werewolf in London Has Fallen** (45%)
+- Clint Eastwood film / Edgar Wright film? — **Million Dollar Baby Driver** (50%)
+- Keira Knightley film / Ben Affleck film? — **Pirates of the Caribbean: The Curse of the Black Pearl Harbor** (45%; require "Black Pearl Harbor")
+- Michael J. Fox film / Greta Gerwig film? — **Stuart Little Women** (55%)
+- Boy with a bear / Outlaw? — **Christopher Robin Hood** (80%)
+- Steve Carell film / Emilia Clarke film? — **Despicable Me Before You** (60%)
+- Pixar feelings / Streep in Kenya? — **Inside Out of Africa** (68%)
+- Father of the Bride star / Goodfellas director? — **Steve Martin Scorsese** (65%)
+- Saoirse Ronan film / Sandra Bullock thriller? — **Lady Bird Box** (45%)
+- George Clooney heist sequel / Jury drama? — **Ocean's Twelve Angry Men** (55%; the film is "12 Angry Men")
+- Disney nap / Disney rose? — **Sleeping Beauty and the Beast** (88%)
+- Titanic director / Charlie's Angels star? — **James Cameron Diaz** (85%)
+
+Three-way smashes:
+
+- Jessica Tandy film / Murder on the Orient Express star / Thelma & Louise director? — **Driving Miss Daisy Ridley Scott** (35%)
+- Audrey Hepburn film / Saoirse Ronan film / Sandra Bullock film? — **My Fair Lady Bird Box** (40%)
+- Jon Favreau film / Zack Snyder film / Dolly Parton film? — **Iron Man of Steel Magnolias** (25%)
+- Vince Vaughn film / Jack Black film / Pillow Talk star? — **Old School of Rock Hudson** (25%)
+- Ben Affleck directed / Ben Affleck starred / Winona Ryder film? — **Gone Baby Gone Girl, Interrupted** (20%)
+
+Before reuse:
+
+- The 2026-12-21 quiz used these smashes, so they are not here: The Lion
+  King Kong, Kill Bill Murray, Avatarzan, Saving Private Ryan Gosling,
+  Titanicolas Cage, There's Something About Mary Poppins, John Wicked, Jack
+  Black Widow, Chicken Runaway Bride, Snow White Men Can't Jump, Michael
+  Baywatch, Jennifer Lawrence of Arabia, Dr. No Country for Old Men, Doris
+  Days of Thunder, and Con Air Force One Flew Over the Cuckoo's Nest. Big Ben
+  Affleck was used on 2026-09-24.
+- Use no more than one Bond film, one Coen brothers film, or one smash with
+  the same person in a round.
+- An overlap must be spelled the same in both halves. Hugh Grant and Gran
+  Torino fail, because "Grant" is not "Gran".
+- Never use a fictional character or a historical figure as a half. This
+  ruled out Jacob Marley & Me and William Wallace & Gromit.
+
 ---
 
 ## Questions
