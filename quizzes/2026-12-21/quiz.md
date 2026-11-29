@@ -116,8 +116,8 @@ Format: open
 ```
 Each question has two or three clues to films or film people. The answers overlap into one phrase: the end of one is the start of the next. For example:
 
-Julia Roberts film / Helen Mirren art-theft film? Pretty Woman in Gold
-Sigourney Weaver space horror / Disney's magical Colombian family film? Aliencanto
+Julia Roberts film / Helen Mirren art-theft film? Pretty Woman + Woman in Gold = Pretty Woman in Gold
+Sigourney Weaver space horror / Disney's magical Colombian family film? Alien + Encanto = Aliencanto
 
 One point for the full smash.
 ```
