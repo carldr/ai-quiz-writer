@@ -95,7 +95,7 @@ Each plot is described badly, but truthfully. Name the film.
 Format: open
 
 ```
-Watch the video. Every clip has Auld Lang Syne played over it, and the song is in every one of these films. Name each film.
+Each of these films has Auld Lang Syne played in it at some point. Name them.
 ```
 
 1. Clip 1 — **The Gold Rush (1925)**
