@@ -22,7 +22,7 @@ body {
 .sheet-header {
   font-size: 24pt;
   font-weight: 700;
-  margin: 0 0 9mm;
+  margin: 0 0 3mm;
   display: flex;
   justify-content: space-between;
   align-items: baseline;
