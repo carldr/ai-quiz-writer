@@ -135,7 +135,11 @@ rather than caught out. Drop the question.
    Where an answer is surprising or has an interesting story behind it, add
    a bracketed note of trivia for the quizmaster to read out with the
    answer. Not every answer needs one, but err towards adding them: the
-   quizmaster can skip a note, so too many costs little. A note must be about what the question
+   quizmaster can skip a note, so too many costs little. Always add a note
+   that answers the obvious follow-up a team will ask on hearing the answer.
+   "Which actor was first cast as Indiana Jones but couldn't get out of a TV
+   contract? — Tom Selleck" makes every team ask "which TV show?", so the
+   note says "Magnum, P.I.". A note must be about what the question
    asks: "Which Beatle mortgaged his house to produce Life of Brian?" earns a
    note on how he came to fund it. A fact about the person or film that has
    nothing to do with the question, such as an actor's early career or where
