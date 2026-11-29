@@ -1,6 +1,6 @@
 # Pub Quiz — 2026-12-21
 
-Total: / 100
+Total: / 115
 
 ## Round 1: Who's Under There? (/ 15)
 
@@ -89,3 +89,27 @@ Each plot is described badly, but truthfully. Name the film.
 13. A man leaves Christmas dinner early for a work trip, and gets home four years later. — **Cast Away**
 14. Two male musicians on the run from gangsters join a girls' band in Florida, and one of them gets engaged to a millionaire. — **Some Like It Hot**
 15. A woman's husband tells her he doesn't care, and she decides to think about it tomorrow. — **Gone with the Wind**
+
+## Round 5: Movie Answer Smash (/ 15)
+
+Format: open
+
+```
+Each question has two (or three) clues to films or film people. The answers overlap into one phrase: the end of one is the start of the next. One point for the full smash.
+```
+
+1. Disney lion film / Giant ape film? — **The Lion King Kong**
+2. Tarantino film / Ghostbuster? — **Kill Bill Murray**
+3. Highest-grossing film ever / Disney jungle film? — **Avatarzan**
+4. Spielberg war film / Drive star? — **Saving Private Ryan Gosling**
+5. Leonardo DiCaprio film / Leaving Las Vegas Oscar winner? — **Titanicolas Cage**
+6. Ben Stiller comedy / Film nanny? — **There's Something About Mary Poppins**
+7. Keanu Reeves film / Cynthia Erivo film? — **John Wicked**
+8. Kung Fu Panda voice / Marvel spy? — **Jack Black Widow**
+9. Aardman film / Julia Roberts film? — **Chicken Runaway Bride**
+10. Disney fairy tale / Wesley Snipes film? — **Snow White Men Can't Jump**
+11. Transformers director / Zac Efron film? — **Michael Baywatch**
+12. Hunger Games star / Desert epic? — **Jennifer Lawrence of Arabia**
+13. Bond film / Coen brothers film? — **Dr. No Country for Old Men**
+14. Calamity Jane star / NASCAR film? — **Doris Days of Thunder**
+15. Nicolas Cage film / Harrison Ford film / Nurse Ratched film? — **Con Air Force One Flew Over the Cuckoo's Nest**
