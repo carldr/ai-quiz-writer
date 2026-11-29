@@ -145,6 +145,26 @@ The quizmaster reads a line in a flat voice; teams name the song.
 32. Vince Vaughn film / Jack Black film / Pillow Talk star? — **Old School of Rock Hudson**
 33. Ben Affleck directed / Ben Affleck starred / Winona Ryder film? — **Gone Baby Gone Girl, Interrupted**
 
+## Video rounds
+
+The quizmaster plays a video of 10 clips, each a film's best-known scene with
+a song played over it. Teams name each film.
+
+### Queen
+
+Every song is by Queen.
+
+1. Highlander (1986) — Who Wants to Live Forever
+2. Wayne's World (1992) — Bohemian Rhapsody
+3. Grosse Pointe Blank (1997) — Under Pressure
+4. Small Soldiers (1998) — Another One Bites the Dust
+5. A Knight's Tale (2001) — We Will Rock You
+6. Moulin Rouge! (2001) — The Show Must Go On
+7. Shaun of the Dead (2004) — Don't Stop Me Now
+8. Ella Enchanted (2004) — Somebody to Love
+9. Happy Feet (2006) — Somebody to Love
+10. Ted (2012) — Flash
+
 ---
 
 ## Questions
