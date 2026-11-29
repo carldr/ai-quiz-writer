@@ -10,37 +10,37 @@ Format: picture
 Each picture shows a famous actor in heavy make-up or costume. Name the actor and the film: half a point each.
 ```
 
-1. **Robin Williams, Mrs. Doubtfire** — images/r1-01.jpg
-2. **Jim Carrey, How the Grinch Stole Christmas (accept The Grinch)** — images/r1-02.jpg
-3. **Angelina Jolie, Maleficent** — images/r1-03.jpg
+1. **Robin Williams, Mrs. Doubtfire (the make-up took four hours; he walked round San Francisco in it unrecognised)** — images/r1-01.jpg
+2. **Jim Carrey, How the Grinch Stole Christmas (accept The Grinch; he hated the make-up so much the producer hired a torture-endurance expert to help him cope)** — images/r1-02.jpg
+3. **Angelina Jolie, Maleficent (her daughter Vivienne played young Aurora, because other children were scared of Jolie in costume)** — images/r1-03.jpg
 4. **Johnny Depp, Edward Scissorhands** — images/r1-04.jpg
-5. **Meryl Streep, The Iron Lady** — images/r1-05.jpg
+5. **Meryl Streep, The Iron Lady (she won the Best Actress Oscar, and the film won for make-up)** — images/r1-05.jpg
 6. **Jack Nicholson, Batman (1989)** — images/r1-06.jpg
-7. **Eddie Murphy, The Nutty Professor** — images/r1-07.jpg
+7. **Eddie Murphy, The Nutty Professor (he also plays Sherman's mother, father, grandmother and brother; it won the make-up Oscar)** — images/r1-07.jpg
 8. **Rami Malek, Bohemian Rhapsody** — images/r1-08.jpg
 9. **Glenn Close, 101 Dalmatians** — images/r1-09.jpg
 10. **Emma Thompson, Nanny McPhee** — images/r1-10.jpg
 11. **Bette Midler, Hocus Pocus** — images/r1-11.jpg
-12. **Mike Myers, Austin Powers: The Spy Who Shagged Me** — images/r1-12.jpg
-13. **Tom Cruise, Tropic Thunder** — images/r1-13.jpg
-14. **Colin Farrell, The Batman** — images/r1-14.jpg
-15. **Dustin Hoffman, Tootsie** — images/r1-15.jpg
+12. **Mike Myers, Austin Powers: The Spy Who Shagged Me (as Fat Bastard; he also plays Austin and Dr. Evil)** — images/r1-12.jpg
+13. **Tom Cruise, Tropic Thunder (as studio boss Les Grossman; Cruise invented the character, and it was kept secret before release)** — images/r1-13.jpg
+14. **Colin Farrell, The Batman (Jeffrey Wright, who plays Gordon, walked straight past him on set without recognising him)** — images/r1-14.jpg
+15. **Dustin Hoffman, Tootsie (as Dorothy Michaels; he said the make-up tests showed him he could not be a beautiful woman, which changed how he saw women)** — images/r1-15.jpg
 
 ## Round 2: The Big Birthday (/ 15)
 
 Format: multiple-choice
 
 1. Which rock star played the Goblin King in Labyrinth, 40 this year? a) Mick Jagger b) David Bowie c) Rod Stewart — **b) David Bowie**
-2. Rocky turns 50 this year. What is Rocky's surname? a) Creed b) Balboa c) Drago — **b) Balboa**
+2. Rocky turns 50 this year. What is Rocky's surname? a) Creed b) Balboa c) Drago — **b) Balboa (Sylvester Stallone wrote the script and turned down a six-figure offer for it unless he could star)**
 3. How old is Top Gun this year? a) 35 b) 40 c) 45 — **b) 40 (1986)**
 4. Which actor directed Matilda, 30 this year, and also played her dad? a) Danny DeVito b) Bob Hoskins c) Joe Pesci — **a) Danny DeVito (Matilda's mum was played by his real wife, Rhea Perlman)**
 5. Which Christmas film, 30 this year, has Arnold Schwarzenegger hunting for a Turbo-Man toy? a) Kindergarten Cop b) Jingle All the Way c) Twins — **b) Jingle All the Way**
-6. Born Free turns 60 this year. What is the name of its lioness? a) Elsa b) Joy c) Nala — **a) Elsa**
+6. Born Free turns 60 this year. What is the name of its lioness? a) Elsa b) Joy c) Nala — **a) Elsa (a real lioness raised by Joy and George Adamson; the stars later founded the Born Free Foundation)**
 7. In Bugsy Malone, 50 this year, which future star played Tallulah? a) Jodie Foster b) Tatum O'Neal c) Drew Barrymore — **a) Jodie Foster (she was 12 when it was filmed; Scott Baio played Bugsy)**
 8. Trainspotting turns 30 this year. Who directed it? a) Danny Boyle b) Guy Ritchie c) Ken Loach — **a) Danny Boyle**
-9. How old is Charlie Chaplin's Modern Times this year? a) 75 b) 85 c) 90 — **c) 90 (1936)**
+9. How old is Charlie Chaplin's Modern Times this year? a) 75 b) 85 c) 90 — **c) 90 (1936; it is the first Chaplin film in which you hear his voice, singing a nonsense song)**
 10. Which actor played Scrooge in the 1951 film Scrooge, 75 this year? a) Michael Caine b) Alastair Sim c) Alec Guinness — **b) Alastair Sim**
-11. Harry Potter and the Philosopher's Stone turns 25 this year. Who played Hagrid? a) Brian Blessed b) Robbie Coltrane c) Ray Winstone — **b) Robbie Coltrane**
+11. Harry Potter and the Philosopher's Stone turns 25 this year. Who played Hagrid? a) Brian Blessed b) Robbie Coltrane c) Ray Winstone — **b) Robbie Coltrane (he was J.K. Rowling's first choice for Hagrid)**
 12. Which actor made his debut as James Bond in Casino Royale, 20 this year? a) Pierce Brosnan b) Daniel Craig c) Clive Owen — **b) Daniel Craig (the Daily Mirror's front page said "The name's Bland… James Bland")**
 13. Who played Moses in The Ten Commandments, 70 this year? a) Yul Brynner b) Charlton Heston c) Kirk Douglas — **b) Charlton Heston (his three-month-old son Fraser played baby Moses)**
 14. Monsters, Inc. turns 25 this year. What does Sulley call the little girl? a) Boo b) Agnes c) Bonnie — **a) Boo (voiced by Mary Gibbs, a Pixar story artist's toddler; the crew followed her round the office with a microphone)**
@@ -58,13 +58,13 @@ Format: open
 6. What name does the department-store Santa give himself in Miracle on 34th Street? — **Kris Kringle (accept Kriss; Edmund Gwenn won an Oscar for the role, and said "Now I know there's a Santa Claus")**
 7. Which British actor, later Professor Snape in Harry Potter, plays the villain Hans Gruber in Die Hard? — **Alan Rickman (it was his first film, and for his fall the crew let go earlier than promised, so his shock is real)**
 8. In The Muppet Christmas Carol, which Muppet narrates the story as Charles Dickens? — **Gonzo (accept The Great Gonzo)**
-9. In Nativity! (2009), which actor, Bilbo in The Hobbit, plays the teacher Mr Maddens? — **Martin Freeman**
+9. In Nativity! (2009), which actor, Bilbo in The Hobbit, plays the teacher Mr Maddens? — **Martin Freeman (the film was partly improvised)**
 10. Which crooner sings the title song in the 1954 film White Christmas? — **Bing Crosby (Guinness lists his recording of White Christmas as the best-selling single ever, at about 50 million)**
 11. Which actor becomes Santa after putting on the suit in The Santa Clause (1994)? — **Tim Allen**
 12. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
-13. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson**
+13. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson (J.K. Simmons plays Santa)**
 14. Which actor plays several roles in The Polar Express, including the conductor? — **Tom Hanks (six: the boy's father, the conductor, the hobo, Scrooge, Santa and, through motion capture, the boy himself; he also narrates)**
-15. In Home Alone, which actor, also in Goodfellas, plays the burglar Harry? — **Joe Pesci**
+15. In Home Alone, which actor, also in Goodfellas, plays the burglar Harry? — **Joe Pesci (Daniel Stern plays Marv; in rehearsal Pesci really bit Macaulay Culkin's finger, and Culkin still has the scar)**
 
 ## Round 4: Badly Explained Plots (/ 15)
 
@@ -75,20 +75,20 @@ Each plot is described badly, but truthfully. Name the film.
 ```
 
 1. A widowed father travels all the way to Sydney to help his son at the dentist. — **Finding Nemo**
-2. A TV weatherman gets stuck in a small Pennsylvania town and becomes very good at the piano. — **Groundhog Day**
-3. A grumpy loner's peace is ruined when the local ruler dumps a crowd of strangers on his land. — **Shrek**
+2. A TV weatherman gets stuck in a small Pennsylvania town and becomes very good at the piano. — **Groundhog Day (Bill Murray; it was filmed in Woodstock, Illinois, not Punxsutawney)**
+3. A grumpy loner's peace is ruined when the local ruler dumps a crowd of strangers on his land. — **Shrek (Chris Farley recorded nearly all of Shrek's lines before he died; Mike Myers replaced him)**
 4. A new business has a bad weekend before it opens when a visiting lawyer is attacked in the toilets. — **Jurassic Park**
-5. A waitress called Sarah hears on the news that two other women with her name have been killed. — **The Terminator**
-6. A family takes in a lodger who floods the bathroom, and a museum worker wants to stuff him. — **Paddington**
+5. A waitress called Sarah hears on the news that two other women with her name have been killed. — **The Terminator (Schwarzenegger was first offered the hero, Kyle Reese)**
+6. A family takes in a lodger who floods the bathroom, and a museum worker wants to stuff him. — **Paddington (Nicole Kidman is the museum taxidermist; Colin Firth voiced the bear before Ben Whishaw replaced him)**
 7. A poor boy's grandfather, who hasn't left his bed in twenty years, suddenly gets up and dances. — **Willy Wonka & the Chocolate Factory (accept Charlie and the Chocolate Factory; Quaker Oats paid for the 1971 film to launch a real Wonka Bar)**
-8. A young man who wants nothing to do with his family's business ends up running it after his father is shot. — **The Godfather**
+8. A young man who wants nothing to do with his family's business ends up running it after his father is shot. — **The Godfather (Al Pacino as Michael)**
 9. A woman with flat feet travels to Los Angeles to find the girl who has been playing with her. — **Barbie**
 10. A farm boy's aunt and uncle buy two second-hand robots, and an old hermit tells him his father was a knight. — **Star Wars (accept A New Hope)**
 11. A bar owner gives up the love of his life by putting her and her husband on a plane. — **Casablanca (nobody ever says "Play it again, Sam"; Ilsa says "Play it, Sam")**
 12. A girl gets engaged to a man she has only just met, and her sister's reaction ruins the summer. — **Frozen**
 13. A man leaves Christmas dinner early for a work trip, and gets home four years later. — **Cast Away (filming stopped for a year so Tom Hanks could lose weight; meanwhile the director made What Lies Beneath)**
-14. Two male musicians on the run from gangsters join a girls' band in Florida, and one of them gets engaged to a millionaire. — **Some Like It Hot**
-15. A woman's husband tells her he doesn't care, and she decides to think about it tomorrow. — **Gone with the Wind**
+14. Two male musicians on the run from gangsters join a girls' band in Florida, and one of them gets engaged to a millionaire. — **Some Like It Hot (Tony Curtis and Jack Lemmon)**
+15. A woman's husband tells her he doesn't care, and she decides to think about it tomorrow. — **Gone with the Wind (Clark Gable and Vivien Leigh)**
 
 ## Round 5: Movie Answer Smash (/ 15)
 
