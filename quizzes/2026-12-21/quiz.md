@@ -59,7 +59,7 @@ Format: open
 7. Which British actor, later Professor Snape in Harry Potter, plays the villain Hans Gruber in Die Hard? — **Alan Rickman (it was his first film, and for his fall the crew let go earlier than promised, so his shock is real)**
 8. In The Muppet Christmas Carol, which Muppet narrates the story as Charles Dickens? — **Gonzo (accept The Great Gonzo)**
 9. In Nativity! (2009), which actor, Bilbo in The Hobbit, plays the teacher Mr Maddens? — **Martin Freeman**
-10. Which crooner sings the title song in the 1954 film White Christmas? — **Bing Crosby (recorded in 18 minutes; Guinness lists it as the best-selling single ever, at about 50 million)**
+10. Which crooner sings the title song in the 1954 film White Christmas? — **Bing Crosby (Guinness lists his recording of White Christmas as the best-selling single ever, at about 50 million)**
 11. Which actor becomes Santa after putting on the suit in The Santa Clause (1994)? — **Tim Allen**
 12. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
 13. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson**
