@@ -1,6 +1,6 @@
 # Pub Quiz — 2026-12-21
 
-Total: / 89
+Total: / 90
 
 ## Round 1: Who's Under There? (/ 15)
 
@@ -46,7 +46,7 @@ Format: multiple-choice
 14. Monsters, Inc. turns 25 this year. What does Sulley call the little girl? a) Boo b) Agnes c) Bonnie — **a) Boo (voiced by Mary Gibbs, a Pixar story artist's toddler, who kept running off round the studio)**
 15. Independence Day turns 30 this year. Which actor punches an alien and says "Welcome to Earth"? a) Will Smith b) Jeff Goldblum c) Bill Pullman — **a) Will Smith**
 
-## Round 3: Christmas Films (/ 14)
+## Round 3: Christmas Films (/ 15)
 
 Format: open
 
@@ -63,7 +63,7 @@ Format: open
 11. Which actor becomes Santa after putting on the suit in The Santa Clause (1994)? — **Tim Allen**
 12. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
 13. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson**
-14. Which actor plays several roles in The Polar Express, including the conductor? — **Tom Hanks**
+14. Which actor plays several roles in The Polar Express, including the conductor? — **Tom Hanks (six: the boy's father, the conductor, the hobo, Scrooge, Santa and, through motion capture, the boy himself; he also narrates)**
 
 ## Round 4: Badly Explained Plots (/ 15)
 
