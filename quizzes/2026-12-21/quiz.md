@@ -33,17 +33,17 @@ Format: multiple-choice
 1. Which rock star played the Goblin King in Labyrinth, 40 this year? a) Mick Jagger b) David Bowie c) Rod Stewart — **b) David Bowie**
 2. Rocky turns 50 this year. What is Rocky's surname? a) Creed b) Balboa c) Drago — **b) Balboa**
 3. How old is Top Gun this year? a) 35 b) 40 c) 45 — **b) 40 (1986)**
-4. Which actor directed Matilda, 30 this year, and also played her dad? a) Danny DeVito b) Bob Hoskins c) Joe Pesci — **a) Danny DeVito**
+4. Which actor directed Matilda, 30 this year, and also played her dad? a) Danny DeVito b) Bob Hoskins c) Joe Pesci — **a) Danny DeVito (Matilda's mum was played by his real wife, Rhea Perlman)**
 5. Which Christmas film, 30 this year, has Arnold Schwarzenegger hunting for a Turbo-Man toy? a) Kindergarten Cop b) Jingle All the Way c) Twins — **b) Jingle All the Way**
 6. Born Free turns 60 this year. What is the name of its lioness? a) Elsa b) Joy c) Nala — **a) Elsa**
-7. In Bugsy Malone, 50 this year, which future star played Tallulah? a) Jodie Foster b) Tatum O'Neal c) Drew Barrymore — **a) Jodie Foster**
+7. In Bugsy Malone, 50 this year, which future star played Tallulah? a) Jodie Foster b) Tatum O'Neal c) Drew Barrymore — **a) Jodie Foster (she was 13)**
 8. Trainspotting turns 30 this year. Who directed it? a) Danny Boyle b) Guy Ritchie c) Ken Loach — **a) Danny Boyle**
 9. How old is Charlie Chaplin's Modern Times this year? a) 75 b) 85 c) 90 — **c) 90 (1936)**
 10. Which actor played Scrooge in the 1951 film Scrooge, 75 this year? a) Michael Caine b) Alastair Sim c) Alec Guinness — **b) Alastair Sim**
 11. Harry Potter and the Philosopher's Stone turns 25 this year. Who played Hagrid? a) Brian Blessed b) Robbie Coltrane c) Ray Winstone — **b) Robbie Coltrane**
-12. Which actor made his debut as James Bond in Casino Royale, 20 this year? a) Pierce Brosnan b) Daniel Craig c) Clive Owen — **b) Daniel Craig**
-13. Who played Moses in The Ten Commandments, 70 this year? a) Yul Brynner b) Charlton Heston c) Kirk Douglas — **b) Charlton Heston**
-14. Monsters, Inc. turns 25 this year. What does Sulley call the little girl? a) Boo b) Agnes c) Bonnie — **a) Boo**
+12. Which actor made his debut as James Bond in Casino Royale, 20 this year? a) Pierce Brosnan b) Daniel Craig c) Clive Owen — **b) Daniel Craig (the tabloids mocked him as "James Blond")**
+13. Who played Moses in The Ten Commandments, 70 this year? a) Yul Brynner b) Charlton Heston c) Kirk Douglas — **b) Charlton Heston (his three-month-old son Fraser played baby Moses)**
+14. Monsters, Inc. turns 25 this year. What does Sulley call the little girl? a) Boo b) Agnes c) Bonnie — **a) Boo (voiced by Mary Gibbs, a Pixar story artist's toddler, who kept running off round the studio)**
 15. Independence Day turns 30 this year. Which actor punches an alien and says "Welcome to Earth"? a) Will Smith b) Jeff Goldblum c) Bill Pullman — **a) Will Smith**
 
 ## Round 3: Christmas Films (/ 15)
@@ -51,16 +51,16 @@ Format: multiple-choice
 Format: open
 
 1. Who plays Buddy, a human raised by elves, in Elf? — **Will Ferrell**
-2. Which actor plays the washed-up rock star Billy Mack, who records "Christmas Is All Around", in Love Actually? — **Bill Nighy**
-3. Who is the Pumpkin King of Halloween Town in The Nightmare Before Christmas? — **Jack Skellington**
+2. Which actor plays the washed-up rock star Billy Mack, who records "Christmas Is All Around", in Love Actually? — **Bill Nighy (the song is a rewrite of "Love Is All Around", which Richard Curtis's Four Weddings had sent to number one for 15 weeks)**
+3. Who is the Pumpkin King of Halloween Town in The Nightmare Before Christmas? — **Jack Skellington (the composer Danny Elfman sang his songs; Chris Sarandon did the speaking voice)**
 4. What is the name of the angel trying to earn his wings in It's a Wonderful Life? — **Clarence**
 5. Which star swaps her Surrey cottage for Cameron Diaz's house in The Holiday? — **Kate Winslet**
-6. What name does the department-store Santa give himself in Miracle on 34th Street? — **Kris Kringle (accept Kriss)**
-7. Which British actor, later Professor Snape in Harry Potter, plays the villain Hans Gruber in Die Hard? — **Alan Rickman**
+6. What name does the department-store Santa give himself in Miracle on 34th Street? — **Kris Kringle (accept Kriss; Edmund Gwenn won an Oscar for the role, and said "Now I know there is a Santa Claus")**
+7. Which British actor, later Professor Snape in Harry Potter, plays the villain Hans Gruber in Die Hard? — **Alan Rickman (it was his first film, and for his fall the crew let go earlier than promised, so his shock is real)**
 8. In The Muppet Christmas Carol, which Muppet narrates the story as Charles Dickens? — **Gonzo (accept The Great Gonzo)**
 9. In Nativity! (2009), which actor, Bilbo in The Hobbit, plays the teacher Mr Maddens? — **Martin Freeman**
-10. In Home Alone, Kevin scares off the pizza boy with a gangster film. Its title spoofs Angels with Dirty Faces. What is it? — **Angels with Filthy Souls**
-11. Which crooner sings the title song in the 1954 film White Christmas? — **Bing Crosby**
+10. In Home Alone, Kevin scares off the pizza boy with a gangster film. Its title spoofs Angels with Dirty Faces. What is it? — **Angels with Filthy Souls (it isn't real: it was shot in one day just for Home Alone)**
+11. Which crooner sings the title song in the 1954 film White Christmas? — **Bing Crosby (recorded in 18 minutes; Guinness lists it as the best-selling single ever, at about 50 million)**
 12. Which actor becomes Santa after putting on the suit in The Santa Clause (1994)? — **Tim Allen**
 13. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
 14. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson**
@@ -80,13 +80,13 @@ Each plot is described badly, but truthfully. Name the film.
 4. A new business has a bad weekend before it opens when a visiting lawyer is attacked in the toilets. — **Jurassic Park**
 5. A waitress called Sarah hears on the news that two other women with her name have been killed. — **The Terminator**
 6. A family takes in a lodger who floods the bathroom, and a museum worker wants to stuff him. — **Paddington**
-7. A poor boy's grandfather, who hasn't left his bed in twenty years, suddenly gets up and dances. — **Willy Wonka & the Chocolate Factory (accept Charlie and the Chocolate Factory)**
+7. A poor boy's grandfather, who hasn't left his bed in twenty years, suddenly gets up and dances. — **Willy Wonka & the Chocolate Factory (accept Charlie and the Chocolate Factory; Quaker Oats paid for the 1971 film to launch a real Wonka Bar, and insisted on the title change)**
 8. A young man who wants nothing to do with his family's business ends up running it after his father is shot. — **The Godfather**
 9. A woman with flat feet travels to Los Angeles to find the girl who has been playing with her. — **Barbie**
 10. A farm boy's aunt and uncle buy two second-hand robots, and an old hermit tells him his father was a knight. — **Star Wars (accept A New Hope)**
-11. A bar owner gives up the love of his life by putting her and her husband on a plane. — **Casablanca**
+11. A bar owner gives up the love of his life by putting her and her husband on a plane. — **Casablanca (nobody ever says "Play it again, Sam"; Ilsa says "Play it, Sam")**
 12. A girl gets engaged to a man she has only just met, and her sister's reaction ruins the summer. — **Frozen**
-13. A man leaves Christmas dinner early for a work trip, and gets home four years later. — **Cast Away**
+13. A man leaves Christmas dinner early for a work trip, and gets home four years later. — **Cast Away (filming stopped for a year so Tom Hanks could lose weight; meanwhile the director made What Lies Beneath)**
 14. Two male musicians on the run from gangsters join a girls' band in Florida, and one of them gets engaged to a millionaire. — **Some Like It Hot**
 15. A woman's husband tells her he doesn't care, and she decides to think about it tomorrow. — **Gone with the Wind**
 
@@ -100,9 +100,9 @@ Each question has two (or three) clues to films or film people. The answers over
 
 1. Disney lion film / Giant ape film? — **The Lion King Kong**
 2. Tarantino film / Ghostbuster? — **Kill Bill Murray**
-3. Highest-grossing film ever / Disney jungle film? — **Avatarzan**
+3. Highest-grossing film ever / Disney jungle film? — **Avatarzan (Endgame overtook Avatar in 2019, and a 2021 re-release in China won Avatar the record back)**
 4. Spielberg war film / Drive star? — **Saving Private Ryan Gosling**
-5. Leonardo DiCaprio film / Leaving Las Vegas Oscar winner? — **Titanicolas Cage**
+5. Leonardo DiCaprio film / Leaving Las Vegas Oscar winner? — **Titanicolas Cage (born a Coppola, he took "Cage" from the Marvel hero Luke Cage)**
 6. Ben Stiller comedy / Film nanny? — **There's Something About Mary Poppins**
 7. Keanu Reeves film / Cynthia Erivo film? — **John Wicked**
 8. Kung Fu Panda voice / Marvel spy? — **Jack Black Widow**
