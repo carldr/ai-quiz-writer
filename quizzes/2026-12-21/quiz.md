@@ -102,7 +102,7 @@ Each question has two (or three) clues to films or film people. The answers over
 2. Tarantino film / Ghostbuster? — **Kill Bill Murray**
 3. Highest-grossing film ever / Disney jungle film? — **Avatarzan (Endgame overtook Avatar in 2019, and a 2021 re-release in China won Avatar the record back)**
 4. Spielberg war film / Drive star? — **Saving Private Ryan Gosling**
-5. Leonardo DiCaprio film / Leaving Las Vegas Oscar winner? — **Titanicolas Cage (born a Coppola, he took "Cage" from the Marvel hero Luke Cage)**
+5. Leonardo DiCaprio film / Leaving Las Vegas Oscar winner? — **Titanicolas Cage**
 6. Ben Stiller comedy / Film nanny? — **There's Something About Mary Poppins**
 7. Keanu Reeves film / Cynthia Erivo film? — **John Wicked**
 8. Kung Fu Panda voice / Marvel spy? — **Jack Black Widow**
