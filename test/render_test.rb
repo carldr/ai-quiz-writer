@@ -394,6 +394,25 @@ class CliTest < Minitest::Test
     end
   end
 
+  # A video round's finished video sits at the top of video/; the downloads it
+  # was cut from sit in video/sources/ and stay on the laptop.
+  def test_round_videos_are_the_mp4s_at_the_top_of_the_video_directory
+    Dir.mktmpdir do |tmp|
+      FileUtils.mkdir_p(File.join(tmp, "video", "sources"))
+      finished = File.join(tmp, "video", "round.mp4").tap { |p| File.write(p, "v") }
+      File.write(File.join(tmp, "video", "sources", "clip.mp4"), "v")
+      File.write(File.join(tmp, "video", "segments.txt"), "t")
+
+      assert_equal [finished], Cli.round_videos(tmp)
+    end
+  end
+
+  def test_a_quiz_without_a_video_directory_has_no_round_videos
+    Dir.mktmpdir do |tmp|
+      assert_equal [], Cli.round_videos(tmp)
+    end
+  end
+
   # Writing a directory tree nobody will look in is worse than failing.
   def test_missing_icloud_drive_raises_render_error
     Dir.mktmpdir do |tmp|

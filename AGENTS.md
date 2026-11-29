@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Commands
 
-- Render a quiz: `ruby scripts/render.rb quizzes/YYYY-MM-DD`. It writes HTML and PDF sheets to `quizzes/YYYY-MM-DD/out/`, then copies the PDFs to `~/Library/Mobile Documents/com~apple~CloudDocs/Quiz/YYYY-MM-DD/`. It needs Google Chrome at `/Applications/Google Chrome.app` and an iCloud Drive; either missing is an error.
+- Render a quiz: `ruby scripts/render.rb quizzes/YYYY-MM-DD`. It writes HTML and PDF sheets to `quizzes/YYYY-MM-DD/out/`, then copies the PDFs, and any video round MP4 at the top of `quizzes/YYYY-MM-DD/video/`, to `~/Library/Mobile Documents/com~apple~CloudDocs/Quiz/YYYY-MM-DD/`. It needs Google Chrome at `/Applications/Google Chrome.app` and an iCloud Drive; either missing is an error.
 - Build the picture review page: `ruby scripts/picture_review.rb quizzes/YYYY-MM-DD`. It reads `quizzes/YYYY-MM-DD/images/candidates/manifest.json` and writes `picture-review.html` beside it. A second argument names another manifest in that directory, such as one for a replacement item, and the page takes its name. The user picks a picture round's theme, items and images on that page, then pastes the copied choices back.
 - Run the tests: `ruby test/render_test.rb` and `ruby test/picture_review_test.rb`
 - Run one test: `ruby test/render_test.rb -n test_name`

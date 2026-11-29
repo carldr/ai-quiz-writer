@@ -18,13 +18,20 @@ module Cli
   ICLOUD_QUIZ_DIR = File.join(Dir.home, "Library/Mobile Documents/com~apple~CloudDocs/Quiz")
 
   # Renders quizzes/YYYY-MM-DD: an .html and a .pdf for each sheet in out/, and a
-  # copy of the PDFs in iCloud Drive. Returns the PDF paths in out/, followed by
-  # the iCloud directory they were copied to.
+  # copy of the PDFs and any round videos in iCloud Drive. Returns the PDF paths
+  # in out/, followed by the iCloud directory they were copied to.
   def self.run(dir)
     out, names, quiz = write_sheets(dir)
     print_pdfs(out, names)
     paths = names.map { |name| File.join(out, "#{name}.pdf") }
-    [*paths, copy_to_icloud(paths, quiz.date, ICLOUD_QUIZ_DIR)]
+    [*paths, copy_to_icloud(paths + round_videos(dir), quiz.date, ICLOUD_QUIZ_DIR)]
+  end
+
+  # The finished videos of a quiz's video rounds: the MP4s at the top of its
+  # video/ directory. The clips they were cut from, in video/sources/, are not
+  # included.
+  def self.round_videos(dir)
+    Dir.glob(File.join(dir, "video", "*.mp4")).sort
   end
 
   # Parses the quiz and writes an .html for each sheet. Returns the out
