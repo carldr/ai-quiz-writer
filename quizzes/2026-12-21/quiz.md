@@ -1,6 +1,6 @@
 # Pub Quiz — 2026-12-21
 
-Total: / 115
+Total: / 90
 
 ## Round 1: Who's Under There? (/ 15)
 
