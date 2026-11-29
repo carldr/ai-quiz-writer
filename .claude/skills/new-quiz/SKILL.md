@@ -132,8 +132,9 @@ rather than caught out. Drop the question.
    team, and flags a round whose average misses 70% or whose ratings do not
    follow the curve.
 5. Draft the full round in the quiz file format (see docs/quiz-format.md).
-   After each answer, add a bracketed note of interesting trivia for the
-   quizmaster to read out with the answer. For example: "George Harrison (he
+   Where an answer is surprising or has an interesting story behind it, add
+   a bracketed note of trivia for the quizmaster to read out with the
+   answer. Most answers need none. For example: "George Harrison (he
    set up HandMade Films to make it after EMI pulled out; Eric Idle called it
    'the most expensive cinema ticket ever issued')". Verify the trivia with
    the answer in step 6. Never put a clue to the answer in the question
