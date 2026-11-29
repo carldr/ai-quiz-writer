@@ -77,7 +77,7 @@ Each plot is described badly, but truthfully. Name the film.
 1. A widowed father travels all the way to Sydney to help his son at the dentist. — **Finding Nemo**
 2. A TV weatherman gets stuck in a small Pennsylvania town and becomes very good at the piano. — **Groundhog Day**
 3. A grumpy loner's peace is ruined when the local ruler dumps a crowd of strangers on his land. — **Shrek**
-4. A new business has a bad opening weekend when a visiting lawyer is attacked in the toilets. — **Jurassic Park**
+4. A new business has a bad weekend before it opens when a visiting lawyer is attacked in the toilets. — **Jurassic Park**
 5. A waitress called Sarah hears on the news that two other women with her name have been killed. — **The Terminator**
 6. A family takes in a lodger who floods the bathroom, and a museum worker wants to stuff him. — **Paddington**
 7. A poor boy's grandfather, who hasn't left his bed in twenty years, suddenly gets up and dances. — **Willy Wonka & the Chocolate Factory (accept Charlie and the Chocolate Factory)**
