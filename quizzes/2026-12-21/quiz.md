@@ -64,6 +64,7 @@ Format: open
 12. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
 13. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson**
 14. Which actor plays several roles in The Polar Express, including the conductor? — **Tom Hanks (six: the boy's father, the conductor, the hobo, Scrooge, Santa and, through motion capture, the boy himself; he also narrates)**
+15. In Home Alone, which actor, also in Goodfellas, plays the burglar Harry? — **Joe Pesci**
 
 ## Round 4: Badly Explained Plots (/ 15)
 
