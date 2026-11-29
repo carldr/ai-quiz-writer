@@ -86,12 +86,18 @@ misheard word can change the answer. Lengthening a question to add a clue is
 a fair way to make a hard question easier, and better than replacing it.
 
 Aim for two or three trick questions per quiz, in whichever rounds suit them;
-fewer is fine when the rounds don't lend themselves to one. A trick question
-is plainly worded, most teams' reflex answer is wrong, and the right answer is
-one they could reach by stopping to think. In September 2026, "Which British
-prime minister has spent the fewest days in office?" was one: the reflex was
-Liz Truss, and the answer was Andy Burnham, then 43 days in. A trick question
-sits in the hard tail of its round's curve.
+fewer is fine when the rounds don't lend themselves to one. In a trick
+question, the premise misleads. The question assumes something that is not
+true, and the answer overturns that assumption. "How many times did Alfred
+Hitchcock win the Oscar for Best Director?" is one: the question assumes he
+won, and the answer is none. A team that stops to question the premise can
+reach the answer. A trick question sits in the hard tail of its round's
+curve.
+
+A question with a true premise and a tempting wrong answer is a hard
+question, not a trick. "Which actress has won the most acting Oscars?"
+tempts teams to say Meryl Streep, but the question's premise is true, and
+the answer is Katharine Hepburn.
 
 A trick question is not a technicality. When the right answer holds only under
 a classification or definition most of the room would reject, such as Cyprus
