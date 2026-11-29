@@ -1,6 +1,6 @@
 # Pub Quiz — 2026-12-21
 
-Total: / 90
+Total: / 100
 
 ## Round 1: Who's Under There? (/ 15)
 
@@ -90,7 +90,26 @@ Each plot is described badly, but truthfully. Name the film.
 14. Two male musicians on the run from gangsters join a girls' band in Florida, and one of them gets engaged to a millionaire. — **Some Like It Hot (Tony Curtis and Jack Lemmon)**
 15. A woman's husband tells her he doesn't care, and she decides to think about it tomorrow. — **Gone with the Wind (Clark Gable and Vivien Leigh)**
 
-## Round 5: Movie Answer Smash (/ 15)
+## Round 5: Auld Lang Syne (/ 10)
+
+Format: open
+
+```
+Watch the video. Every clip has Auld Lang Syne played over it, and the song is in every one of these films. Name each film.
+```
+
+1. Clip 1 — **The Gold Rush (1925)**
+2. Clip 2 — **Holiday (1938)**
+3. Clip 3 — **Meet Me in St. Louis (1944)**
+4. Clip 4 — **Sunset Boulevard (1950)**
+5. Clip 5 — **The Apartment (1960)**
+6. Clip 6 — **The Poseidon Adventure (1972)**
+7. Clip 7 — **When Harry Met Sally... (1989)**
+8. Clip 8 — **While You Were Sleeping (1995)**
+9. Clip 9 — **Sex and the City (2008)**
+10. Clip 10 — **Iron Man 3 (2013)**
+
+## Round 6: Movie Answer Smash (/ 15)
 
 Format: open
 
@@ -114,7 +133,7 @@ Each question has two (or three) clues to films or film people. The answers over
 14. Calamity Jane star / NASCAR film? — **Doris Days of Thunder**
 15. Nicolas Cage film / Harrison Ford film / Nurse Ratched film? — **Con Air Force One Flew Over the Cuckoo's Nest**
 
-## Round 6: Film General Knowledge (/ 15)
+## Round 7: Film General Knowledge (/ 15)
 
 Format: open
 
