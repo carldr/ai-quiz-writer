@@ -99,7 +99,7 @@ Each plot is described badly, but truthfully. Name the film.
 Format: open
 
 ```
-Each of these films has Auld Lang Syne played in it at some point. Name them.
+Auld Lang Syne is played at some point in each of these films. Name them.
 ```
 
 1. Clip 1 — **The Gold Rush (1925)**
