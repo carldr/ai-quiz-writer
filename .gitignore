@@ -2,3 +2,5 @@
 .DS_Store
 quizzes/*/video/cuts/
 quizzes/*/video/frames/
+quizzes/*/video/sources/*.mp4
+quizzes/*/video/sources/*.m4a
