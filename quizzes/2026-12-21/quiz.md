@@ -119,7 +119,7 @@ Each question has two (or three) clues to films or film people. The answers over
 Format: open
 
 1. Which sci-fi sequel, starring Timothée Chalamet and Zendaya, opened in UK cinemas on Friday? — **Dune: Part Three (accept Dune)**
-2. Which film has the line "Life is like a box of chocolates"? — **Forrest Gump**
+2. Which film has the line "Mama always said life was like a box of chocolates"? — **Forrest Gump (the line is often misquoted as "Life is like a box of chocolates")**
 3. Snow White and the Seven Dwarfs premiered 89 years ago today. Which dwarf is the only one without a beard? — **Dopey**
 4. Which actor was named the new James Bond in November? — **Robert Pattinson**
 5. Which actress has won the most Oscars for acting? — **Katharine Hepburn (4; Meryl Streep has 3)**
@@ -128,8 +128,8 @@ Format: open
 8. Who plays the villain Doctor Doom in Avengers: Doomsday, released in UK cinemas last Wednesday? — **Robert Downey Jr**
 9. Who died 60 years ago last week, having won more Oscars than any other person? — **Walt Disney (26)**
 10. Which actor was first cast as Indiana Jones but couldn't get out of a TV contract? — **Tom Selleck (the show was Magnum, P.I.; Harrison Ford got the part)**
-11. Which Beatle mortgaged his house to produce Monty Python's Life of Brian? — **George Harrison (he set up HandMade Films to make it after EMI pulled out; Eric Idle called it "the most expensive cinema ticket ever issued"; he also has a cameo as Mr Papadopoulos)**
-12. What is the name of the stock scream sound effect heard in over 400 films and TV shows since the 1950s? — **The Wilhelm scream (heard in every original Star Wars film, Raiders of the Lost Ark, Toy Story, The Two Towers, Reservoir Dogs, Batman Returns, Titanic and Doctor Who)**
-13. Which British film company opened its films with a man striking a giant gong? — **Rank (accept J. Arthur Rank)**
+11. Which Beatle mortgaged his house to produce Monty Python's Life of Brian? — **George Harrison (he set up HandMade Films to make it after EMI pulled out; Eric Idle called it "the most anybody's ever paid for a cinema ticket in history"; he also has a cameo as Mr Papadopoulos)**
+12. What is the name of the stock scream sound effect heard in over 400 films and TV shows since the 1950s? — **The Wilhelm scream (heard in every original Star Wars film, Raiders of the Lost Ark, Toy Story, The Two Towers, Reservoir Dogs, Batman Returns and Titanic)**
+13. Which British film company opened its films with a man striking a giant gong? — **Rank (accept J. Arthur Rank or General Film Distributors, which introduced the gongman in 1935 before becoming part of Rank)**
 14. What was the first feature-length film with synchronised spoken dialogue? — **The Jazz Singer**
-15. In The Greatest Showman, which actress mimes "Never Enough" while the voice heard is Loren Allred's? — **Rebecca Ferguson (Allred revealed herself as the voice on Britain's Got Talent in 2022)**
+15. In The Greatest Showman, which actress mimes "Never Enough" while the voice heard is Loren Allred's? — **Rebecca Ferguson (Allred sang "Never Enough" on Britain's Got Talent in 2022 and told the judges she was the voice)**
