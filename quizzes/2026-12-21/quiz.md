@@ -30,6 +30,10 @@ Each picture shows a famous actor in heavy make-up or costume. Name the actor an
 
 Format: multiple-choice
 
+```
+Every question is about a film with a big birthday in 2026: a round number such as 40, 50 or 90 years. Circle a, b or c.
+```
+
 1. Which actress played Sarah, who must rescue her baby brother in Labyrinth, 40 this year? a) Molly Ringwald b) Jennifer Connelly c) Winona Ryder — **b) Jennifer Connelly (she was 14 when Jim Henson cast her)**
 2. Rocky turns 50 this year. Which actress played Adrian? a) Talia Shire b) Diane Keaton c) Sally Field — **a) Talia Shire (Francis Ford Coppola's sister; it earned her a Best Actress Oscar nomination)**
 3. How old is Top Gun this year? a) 35 b) 40 c) 45 — **b) 40 (1986)**
