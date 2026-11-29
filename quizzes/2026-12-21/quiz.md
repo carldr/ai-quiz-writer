@@ -100,7 +100,7 @@ Each question has two (or three) clues to films or film people. The answers over
 
 1. Disney lion film / Giant ape film? — **The Lion King Kong**
 2. Tarantino film / Ghostbuster? — **Kill Bill Murray**
-3. Highest-grossing film ever / Disney jungle film? — **Avatarzan (Endgame overtook Avatar in 2019, and a 2021 re-release in China won Avatar the record back)**
+3. Highest-grossing film ever / Disney jungle film? — **Avatarzan**
 4. Spielberg war film / Drive star? — **Saving Private Ryan Gosling**
 5. Leonardo DiCaprio film / Leaving Las Vegas Oscar winner? — **Titanicolas Cage**
 6. Ben Stiller comedy / Film nanny? — **There's Something About Mary Poppins**
