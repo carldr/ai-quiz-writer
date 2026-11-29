@@ -701,3 +701,12 @@ One Battle After Another, starring Leonardo DiCaprio, won Best Picture at the Os
 - Source: https://www.rollingstone.com/tv-movies/tv-movie-news/one-battle-after-another-oscars-best-picture-winner-1235530548/
 - Drafted for the 2026-12-21 film quiz and not used there, because that round had too many Oscar questions.
 - Vetted 2026-11-29.
+
+### Film Oscar questions
+
+Dropped from the 2026-12-21 film quiz, which had too many Oscar questions.
+
+- Which South Korean film was the first not in English to win Best Picture? — **Parasite**
+- Which film won the first Academy Award for Best Picture? — **Wings**
+- What was the first animated film nominated for Best Picture? — **Beauty and the Beast (1991)**
+- At the 2017 Oscars, which film was wrongly announced as Best Picture? — **La La Land (Moonlight won)**
