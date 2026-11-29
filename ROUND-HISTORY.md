@@ -6,6 +6,12 @@ Format is how teams answer, named as in the `Format:` line of `quiz.md`: `pictur
 
 | Date | R | Round | Format | Theme / gimmick |
 |---|---|---|---|---|
+| 2026-12-21 | 1 | Who's Under There? | picture | actors in heavy make-up; name actor and film, half a point each (film quiz, Magic Lantern) |
+| 2026-12-21 | 2 | The Big Birthday | multiple-choice | films with round-number anniversaries in 2026 (/15) |
+| 2026-12-21 | 3 | Christmas Films | open | Christmas films (/15) |
+| 2026-12-21 | 4 | Badly Explained Plots | open | name the film from a deliberately unhelpful summary (/15) |
+| 2026-12-21 | 5 | Movie Answer Smash | open | two or three film answers overlap into one phrase (/15) |
+| 2026-12-21 | 6 | Film General Knowledge | open | — (/15) |
 | 2026-09-24 | 1 | Henson's Creatures | picture | Jim Henson characters, on his 90th birthday |
 | 2026-09-24 | 2 | Film Taglines | multiple-choice | name the film from its poster tagline |
 | 2026-09-24 | 3 | Answer Smash | open | two answers overlap into one phrase |
