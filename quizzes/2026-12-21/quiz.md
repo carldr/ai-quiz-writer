@@ -30,19 +30,19 @@ Each picture shows a famous actor in heavy make-up or costume. Name the actor an
 
 Format: multiple-choice
 
-1. Which rock star played the Goblin King in Labyrinth, 40 this year? a) Mick Jagger b) David Bowie c) Rod Stewart — **b) David Bowie**
-2. Rocky turns 50 this year. What is Rocky's surname? a) Creed b) Balboa c) Drago — **b) Balboa (Sylvester Stallone wrote the script and turned down a six-figure offer for it unless he could star)**
+1. Which actress played Sarah, who must rescue her baby brother in Labyrinth, 40 this year? a) Molly Ringwald b) Jennifer Connelly c) Winona Ryder — **b) Jennifer Connelly (she was 14 when Jim Henson cast her)**
+2. Rocky turns 50 this year. Which actress played Adrian? a) Talia Shire b) Diane Keaton c) Sally Field — **a) Talia Shire (Francis Ford Coppola's sister; it earned her a Best Actress Oscar nomination)**
 3. How old is Top Gun this year? a) 35 b) 40 c) 45 — **b) 40 (1986)**
 4. Which actor directed Matilda, 30 this year, and also played her dad? a) Danny DeVito b) Bob Hoskins c) Joe Pesci — **a) Danny DeVito (Matilda's mum was played by his real wife, Rhea Perlman)**
 5. Which Christmas film, 30 this year, has Arnold Schwarzenegger hunting for a Turbo-Man toy? a) Kindergarten Cop b) Jingle All the Way c) Twins — **b) Jingle All the Way**
 6. Born Free turns 60 this year. What is the name of its lioness? a) Elsa b) Joy c) Nala — **a) Elsa (a real lioness raised by Joy and George Adamson; the stars later founded the Born Free Foundation)**
 7. In Bugsy Malone, 50 this year, which future star played Tallulah? a) Jodie Foster b) Tatum O'Neal c) Drew Barrymore — **a) Jodie Foster (she was 12 when it was filmed; Scott Baio played Bugsy)**
-8. Trainspotting turns 30 this year. Who directed it? a) Danny Boyle b) Guy Ritchie c) Ken Loach — **a) Danny Boyle**
+8. Which actress made her film debut as Diane in Trainspotting, 30 this year? a) Kelly Macdonald b) Laura Fraser c) Shirley Henderson — **a) Kelly Macdonald (she was a Glasgow barmaid who answered an open-casting flyer)**
 9. How old is Charlie Chaplin's Modern Times this year? a) 75 b) 85 c) 90 — **c) 90 (1936; it is the first Chaplin film in which you hear his voice, singing a nonsense song)**
 10. Which actor played Scrooge in the 1951 film Scrooge, 75 this year? a) Michael Caine b) Alastair Sim c) Alec Guinness — **b) Alastair Sim**
 11. Harry Potter and the Philosopher's Stone turns 25 this year. Who played Hagrid? a) Brian Blessed b) Robbie Coltrane c) Ray Winstone — **b) Robbie Coltrane (he was J.K. Rowling's first choice for Hagrid)**
-12. Which actor made his debut as James Bond in Casino Royale, 20 this year? a) Pierce Brosnan b) Daniel Craig c) Clive Owen — **b) Daniel Craig (the Daily Mirror's front page said "The name's Bland… James Bland")**
-13. Who played Moses in The Ten Commandments, 70 this year? a) Yul Brynner b) Charlton Heston c) Kirk Douglas — **b) Charlton Heston (his three-month-old son Fraser played baby Moses)**
+12. Who played Vesper Lynd in Casino Royale, 20 this year? a) Rosamund Pike b) Eva Green c) Olga Kurylenko — **b) Eva Green**
+13. Who played the governess Anna in The King and I, 70 this year? a) Julie Andrews b) Deborah Kerr c) Jean Simmons — **b) Deborah Kerr (Marni Nixon sang most of her songs; the studio made Nixon sign a contract to keep it secret)**
 14. Monsters, Inc. turns 25 this year. What does Sulley call the little girl? a) Boo b) Agnes c) Bonnie — **a) Boo (voiced by Mary Gibbs, a Pixar story artist's toddler; the crew followed her round the office with a microphone)**
 15. Independence Day turns 30 this year. Which actor punches an alien and says "Welcome to Earth"? a) Will Smith b) Jeff Goldblum c) Bill Pullman — **a) Will Smith**
 
@@ -51,7 +51,7 @@ Format: multiple-choice
 Format: open
 
 1. Who plays Buddy, a human raised by elves, in Elf? — **Will Ferrell**
-2. Which actor plays the washed-up rock star Billy Mack, who records "Christmas Is All Around", in Love Actually? — **Bill Nighy (the song rewrites Wet Wet Wet's "Love Is All Around", 15 weeks at number one after Richard Curtis used it in Four Weddings)**
+2. Which actress plays Natalie, the Prime Minister's tea lady, in Love Actually? — **Martine McCutcheon**
 3. Who is the Pumpkin King of Halloween Town in The Nightmare Before Christmas? — **Jack Skellington (the composer Danny Elfman sang his songs; Chris Sarandon did the speaking voice)**
 4. What is the name of the angel trying to earn his wings in It's a Wonderful Life? — **Clarence**
 5. Which star swaps her Surrey cottage for Cameron Diaz's house in The Holiday? — **Kate Winslet**
