@@ -1,6 +1,6 @@
 ---
 name: vet-suggestions
-description: Research the question and round ideas in SUGGESTIONS.md, reject the poor ones, and move the good ones into CORPUS.md with notes. Use when the user asks to vet or check their suggestions.
+description: Research the question and round ideas in SUGGESTIONS.md, reject the poor ones, and move the good ones into CORPUS.md. Use when the user asks to vet or check their suggestions.
 ---
 
 # Vet suggestions
@@ -42,8 +42,7 @@ challenge, drop it. If in doubt, drop it; there are always more questions.
 
 Beyond that test, how hard a question is depends on its wording, which is fitted to a round's
 curve when the round is written, so a question's difficulty is left to then.
-A trick question, as `new-quiz` defines it, is worth keeping; say so in its
-notes.
+A trick question, as `new-quiz` defines it, is worth keeping.
 
 A round idea is viable when an average team could score 70% on the theme:
 enough of its facts are widely known, or can be worked out by a team that
@@ -102,33 +101,22 @@ to exist for every item; check that candidates exist, and fetch nothing.
    answers. The user confirms, overrides, or asks for rework; a reworked round
    is researched and reviewed again as in steps 3 and 4, and shown again.
    When a round is rejected, offer its questions that meet the standard for
-   the Questions section of CORPUS.md, each noting the formats it suits. For
-   example, "Simon & Garfunkel first recorded as Tom and Jerry" suits true or
-   false, or multiple choice against two other cartoon duos.
+   the Questions section of CORPUS.md.
 9. A suggestion the user defers stays in SUGGESTIONS.md for a later run. Every
    other suggestion is deleted from it once decided.
 
 ## Corpus entries
 
-A round goes under the heading for its round type, and carries its title, a
-line saying it was vetted from SUGGESTIONS.md on today's date, why it is a
-good round, any occasion it suits, the reviewer's verdict and expected
-average, the sample questions in quiz file format (docs/quiz-format.md), and
-a "Before reuse:" note of known faults. The sample questions are candidates,
-not fitted to the curve.
+Keep every entry to the question and its answer. `/new-quiz` checks every
+answer again and dedupes every question again when it uses an entry, so
+sources, explanations and notes add nothing, and they make the file hard to
+read.
 
-A question goes under Questions, under a heading that names it. It opens with
-the fact in one sentence, ending in the bold answer, then a list:
+A round goes under the heading for its round type: its title as a heading,
+then its questions as a numbered list in quiz file format
+(docs/quiz-format.md). Add one line under the title only when the round needs
+it to make sense, such as how the quizmaster reads the questions.
 
-- Asked as: the baseline wording;
-- Explained: the answer in plain words, complete enough for the quizmaster to
-  read out or to settle a team's challenge with;
-- Easier and Harder: clues to add or remove, or a change of format;
-- Accuracy: wording that must stay for the question to be true;
-- Marking: answers to accept or refuse;
-- Faults: known weaknesses;
-- Why: why it is a good question;
-- Vetted: today's date.
-
-Asked as, Explained, Why and Vetted are always there; the rest only where there is
-something to say.
+A question goes under Questions as one list item: the question, then the bold
+answer, such as "Until 1969, Black Sabbath were named after which planet? —
+**Earth**".

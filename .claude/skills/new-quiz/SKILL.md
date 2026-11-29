@@ -115,8 +115,7 @@ rather than caught out. Drop the question.
    answer pair in it is taken literally: rephrase a question or change its
    format to fit the round, as the Difficulty section describes. It still goes
    through steps 4 to 8 in full, and its answers are re-verified and
-   re-deduped from scratch. Each entry records its own known faults; read
-   those before proposing it.
+   re-deduped from scratch.
 2. Start a sub-agent per picked theme, in parallel, each generating example
    questions for its theme. Give each sub-agent ROUND-HISTORY.md to read for
    tone and to avoid recent overlaps, and the Difficulty section to pitch its
