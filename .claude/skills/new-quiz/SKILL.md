@@ -273,8 +273,9 @@ Affleck or Tony Blair Witch Project.
   Wonderland.
 - Score one point for the full smash, with no half points.
 - Give two worked examples in the round's instructions, so teams see the
-  shape before the first question. Neither example may be a question or
-  answer elsewhere in the quiz.
+  shape before the first question: one that overlaps on a whole word, as in
+  Elton John Lewis, and one that splits a word, as in Buda-pesto. Neither
+  example may be a question or answer elsewhere in the quiz.
 - Give no trivia notes. The answer is the joined phrase, so there is
   nothing for a note to explain.
 
