@@ -82,11 +82,11 @@ Each plot is described badly, but truthfully. Name the film.
 2. A TV weatherman gets stuck in a small Pennsylvania town and becomes very good at the piano. — **Groundhog Day (Bill Murray; it was filmed in Woodstock, Illinois, not Punxsutawney)**
 3. A grumpy loner's peace is ruined when the local ruler dumps a crowd of strangers on his land. — **Shrek (Chris Farley recorded nearly all of Shrek's lines before he died; Mike Myers replaced him)**
 4. A new business has a bad weekend before it opens when a visiting lawyer is attacked in the toilets. — **Jurassic Park**
-5. A waitress called Sarah hears on the news that two other women with her name have been killed. — **The Terminator (Schwarzenegger was first offered the hero, Kyle Reese)**
+5. A waitress called Sarah hears on the news that two other women with her name have been killed. — **The Terminator**
 6. A family takes in a lodger who floods the bathroom, and a museum worker wants to stuff him. — **Paddington (Nicole Kidman is the museum taxidermist; Colin Firth voiced the bear before Ben Whishaw replaced him)**
 7. A poor boy's grandfather, who hasn't left his bed in twenty years, suddenly gets up and dances. — **Willy Wonka & the Chocolate Factory (accept Charlie and the Chocolate Factory; Quaker Oats paid for the 1971 film to launch a real Wonka Bar)**
 8. A young man who wants nothing to do with his family's business ends up running it after his father is shot. — **The Godfather (Al Pacino as Michael)**
-9. A woman with flat feet travels to Los Angeles to find the girl who has been playing with her. — **Barbie**
+9. A woman with flat feet travels to Los Angeles to find the person who has been playing with her. — **Barbie**
 10. A farm boy's aunt and uncle buy two second-hand robots, and an old hermit tells him his father was a knight. — **Star Wars (accept A New Hope)**
 11. A bar owner gives up the love of his life by putting her and her husband on a plane. — **Casablanca (nobody ever says "Play it again, Sam"; Ilsa says "Play it, Sam")**
 12. A girl gets engaged to a man she has only just met, and her sister's reaction ruins the summer. — **Frozen**
@@ -128,7 +128,7 @@ One point for the full smash.
 
 1. Disney lion film / Giant ape film? — **The Lion King Kong**
 2. Tarantino film / Ghostbuster? — **Kill Bill Murray**
-3. Highest-grossing film ever / Disney jungle film? — **Avatarzan**
+3. James Cameron film / Disney jungle film? — **Avatarzan**
 4. Spielberg war film / Drive star? — **Saving Private Ryan Gosling**
 5. Leonardo DiCaprio film / Leaving Las Vegas Oscar winner? — **Titanicolas Cage**
 6. Ben Stiller comedy / Film nanny? — **There's Something About Mary Poppins**
@@ -140,7 +140,7 @@ One point for the full smash.
 12. Hunger Games star / Desert epic? — **Jennifer Lawrence of Arabia**
 13. Bond film / Coen brothers film? — **Dr. No Country for Old Men**
 14. Calamity Jane star / NASCAR film? — **Doris Days of Thunder**
-15. Nicolas Cage film / Harrison Ford film / Nurse Ratched film? — **Con Air Force One Flew Over the Cuckoo's Nest**
+15. Prison-plane action film / Harrison Ford film / Nurse Ratched film? — **Con Air Force One Flew Over the Cuckoo's Nest**
 
 ## Round 7: Film General Knowledge (/ 15)
 
@@ -153,7 +153,7 @@ Format: open
 5. Which actress has won the most Oscars for acting? — **Katharine Hepburn (4; Meryl Streep has 3)**
 6. The 1984 film of A Christmas Carol, starring George C. Scott, was filmed in which Shropshire town? — **Shrewsbury**
 7. What was the first full-length film made entirely by computer animation? — **Toy Story**
-8. Who plays the villain Doctor Doom in Avengers: Doomsday, released in UK cinemas last Wednesday? — **Robert Downey Jr**
+8. Who plays the villain Doctor Doom in Avengers: Doomsday, released in UK cinemas on Wednesday? — **Robert Downey Jr**
 9. Who died 60 years ago last week, having won more Oscars than any other person? — **Walt Disney (26)**
 10. Which actor was first cast as Indiana Jones but couldn't get out of a TV contract? — **Tom Selleck (the show was Magnum, P.I.; Harrison Ford got the part)**
 11. Which Beatle mortgaged his house to produce Monty Python's Life of Brian? — **George Harrison (he set up HandMade Films to make it after EMI pulled out; Eric Idle called it "the most anybody's ever paid for a cinema ticket in history"; he also has a cameo as Mr Papadopoulos)**
