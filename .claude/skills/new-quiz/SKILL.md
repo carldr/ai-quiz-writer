@@ -138,7 +138,11 @@ rather than caught out. Drop the question.
    asks: "Which Beatle mortgaged his house to produce Life of Brian?" earns a
    note on how he came to fund it. A fact about the person or film that has
    nothing to do with the question, such as an actor's early career or where
-   their stage name came from, does not qualify. For example: "George Harrison (he
+   their stage name came from, does not qualify. In a picture round, add a
+   note only where the answer or the picture is surprising, such as the
+   hours an actor spent in make-up for the role.
+   Include only trivia confirmed by sources you are certain of. A repeated
+   myth is as bad as a wrong answer, so cut any note in doubt. For example: "George Harrison (he
    set up HandMade Films to make it after EMI pulled out; Eric Idle called it
    'the most expensive cinema ticket ever issued')". Verify the trivia with
    the answer in step 6. Never put a clue to the answer in the question
