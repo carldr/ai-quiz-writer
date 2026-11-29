@@ -82,7 +82,7 @@ Each plot is described badly, but truthfully. Name the film.
 6. A family takes in a lodger who floods the bathroom, and a museum worker wants to stuff him. — **Paddington**
 7. A poor boy's grandfather, who hasn't left his bed in twenty years, suddenly gets up and dances. — **Willy Wonka & the Chocolate Factory (accept Charlie and the Chocolate Factory)**
 8. A young man who wants nothing to do with his family's business ends up running it after his father is shot. — **The Godfather**
-9. A woman with flat feet travels to Los Angeles to visit the company that made her. — **Barbie**
+9. A woman with flat feet travels to Los Angeles to find the girl who has been playing with her. — **Barbie**
 10. A farm boy's aunt and uncle buy two second-hand robots, and an old hermit tells him his father was a knight. — **Star Wars (accept A New Hope)**
 11. A bar owner gives up the love of his life by putting her and her husband on a plane. — **Casablanca**
 12. A girl gets engaged to a man she has only just met, and her sister's reaction ruins the summer. — **Frozen**
