@@ -678,3 +678,26 @@ Black Sabbath were called Earth until 1969, when they renamed themselves after t
 - Marking: if the wording is looser than "until 1969" or "just before", Polka Tulk has to be accepted.
 - Why: the room knows Black Sabbath and Ozzy, and the horror-film origin of the name is worth hearing.
 - Vetted 2026-09-23.
+
+### Hitchcock never won Best Director
+
+Alfred Hitchcock was nominated for the Oscar for Best Director five times and never won it. — **None**
+
+- Asked as: "How many times did Alfred Hitchcock win the Oscar for Best Director?"
+- Explained: he was nominated for Rebecca, Lifeboat, Spellbound, Rear Window and Psycho. Rebecca won Best Picture in 1941, but that award went to its producer, David O. Selznick. The Academy gave Hitchcock the Irving G. Thalberg Memorial Award in 1968.
+- Trick: the question assumes he won, and the answer is none.
+- Accuracy: say "Best Director". Rebecca's Best Picture win was not his award.
+- Source: https://wikipedia.com/wiki/List_of_awards_and_nominations_received_by_Alfred_Hitchcock
+- Drafted for the 2026-12-21 film quiz and not used there, because that round had too many Oscar questions.
+- Vetted 2026-11-29.
+
+### Best Picture at the 2026 Oscars
+
+One Battle After Another, starring Leonardo DiCaprio, won Best Picture at the Oscars in March 2026. — **One Battle After Another**
+
+- Asked as: "Which Leonardo DiCaprio film won Best Picture at the Oscars in March?"
+- Explained: Paul Thomas Anderson's film won Best Picture at the 98th Academy Awards. Michael B. Jordan won Best Actor for Sinners, and Jessie Buckley won Best Actress for Hamnet.
+- Accuracy: the wording "in March" holds only for a quiz in 2026. Later, say "in March 2026" or "at the 2026 Oscars".
+- Source: https://www.rollingstone.com/tv-movies/tv-movie-news/one-battle-after-another-oscars-best-picture-winner-1235530548/
+- Drafted for the 2026-12-21 film quiz and not used there, because that round had too many Oscar questions.
+- Vetted 2026-11-29.
