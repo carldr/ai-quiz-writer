@@ -272,6 +272,9 @@ Affleck or Tony Blair Witch Project.
   fun, very long answer, such as A Town Called M-Alice's Adventures in
   Wonderland.
 - Score one point for the full smash, with no half points.
+- Give two worked examples in the round's instructions, so teams see the
+  shape before the first question. Neither example may be a question or
+  answer elsewhere in the quiz.
 - Give no trivia notes. The answer is the joined phrase, so there is
   nothing for a note to explain.
 
