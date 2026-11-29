@@ -50,10 +50,10 @@ Format: multiple-choice
 
 Format: open
 
-1. Who plays Buddy, a human raised by elves, in Elf? — **Will Ferrell**
+1. Which actress plays Jovie, the store elf Buddy falls for, in Elf? — **Zooey Deschanel (Jon Favreau added "Baby, It's Cold Outside" after he heard her sing)**
 2. Which actor plays the washed-up rock star Billy Mack, who records "Christmas Is All Around", in Love Actually? — **Bill Nighy (the song rewrites Wet Wet Wet's "Love Is All Around", 15 weeks at number one after Richard Curtis used it in Four Weddings)**
 3. Who is the Pumpkin King of Halloween Town in The Nightmare Before Christmas? — **Jack Skellington (the composer Danny Elfman sang his songs; Chris Sarandon did the speaking voice)**
-4. What is the name of the angel trying to earn his wings in It's a Wonderful Life? — **Clarence**
+4. Which actress plays Mary, George Bailey's wife, in It's a Wonderful Life? — **Donna Reed (she later called it her favourite of her films)**
 5. Which star swaps her Surrey cottage for Cameron Diaz's house in The Holiday? — **Kate Winslet**
 6. What name does the department-store Santa give himself in Miracle on 34th Street? — **Kris Kringle (accept Kriss; Edmund Gwenn won an Oscar for the role, and said "Now I know there's a Santa Claus")**
 7. Which British actor, later Professor Snape in Harry Potter, plays the villain Hans Gruber in Die Hard? — **Alan Rickman (it was his first film, and for his fall the crew let go earlier than promised, so his shock is real)**
@@ -64,7 +64,7 @@ Format: open
 12. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
 13. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson (J.K. Simmons plays Santa)**
 14. Which actor plays several roles in The Polar Express, including the conductor? — **Tom Hanks (six: the boy's father, the conductor, the hobo, Scrooge, Santa and, through motion capture, the boy himself; he also narrates)**
-15. In Home Alone, which actor, also in Goodfellas, plays the burglar Harry? — **Joe Pesci (Daniel Stern plays Marv; in rehearsal Pesci really bit Macaulay Culkin's finger, and Culkin still has the scar)**
+15. In Home Alone, which actress plays Kevin's mother? — **Catherine O'Hara**
 
 ## Round 4: Badly Explained Plots (/ 15)
 
