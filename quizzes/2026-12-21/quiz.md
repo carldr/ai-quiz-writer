@@ -1,6 +1,6 @@
 # Pub Quiz — 2026-12-21
 
-Total: / 90
+Total: / 89
 
 ## Round 1: Who's Under There? (/ 15)
 
@@ -46,7 +46,7 @@ Format: multiple-choice
 14. Monsters, Inc. turns 25 this year. What does Sulley call the little girl? a) Boo b) Agnes c) Bonnie — **a) Boo (voiced by Mary Gibbs, a Pixar story artist's toddler, who kept running off round the studio)**
 15. Independence Day turns 30 this year. Which actor punches an alien and says "Welcome to Earth"? a) Will Smith b) Jeff Goldblum c) Bill Pullman — **a) Will Smith**
 
-## Round 3: Christmas Films (/ 15)
+## Round 3: Christmas Films (/ 14)
 
 Format: open
 
@@ -59,12 +59,11 @@ Format: open
 7. Which British actor, later Professor Snape in Harry Potter, plays the villain Hans Gruber in Die Hard? — **Alan Rickman (it was his first film, and for his fall the crew let go earlier than promised, so his shock is real)**
 8. In The Muppet Christmas Carol, which Muppet narrates the story as Charles Dickens? — **Gonzo (accept The Great Gonzo)**
 9. In Nativity! (2009), which actor, Bilbo in The Hobbit, plays the teacher Mr Maddens? — **Martin Freeman**
-10. In Home Alone, Kevin scares off the pizza boy with a gangster film. Its title spoofs Angels with Dirty Faces. What is it? — **Angels with Filthy Souls (it isn't real: it was shot in one day just for Home Alone)**
-11. Which crooner sings the title song in the 1954 film White Christmas? — **Bing Crosby (recorded in 18 minutes; Guinness lists it as the best-selling single ever, at about 50 million)**
-12. Which actor becomes Santa after putting on the suit in The Santa Clause (1994)? — **Tim Allen**
-13. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
-14. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson**
-15. Which actor plays several roles in The Polar Express, including the conductor? — **Tom Hanks**
+10. Which crooner sings the title song in the 1954 film White Christmas? — **Bing Crosby (recorded in 18 minutes; Guinness lists it as the best-selling single ever, at about 50 million)**
+11. Which actor becomes Santa after putting on the suit in The Santa Clause (1994)? — **Tim Allen**
+12. Which 2011 Aardman film is about Santa's clumsy younger son, voiced by James McAvoy? — **Arthur Christmas**
+13. Which wrestler-turned-actor plays Santa's head of security in Red One (2024)? — **Dwayne Johnson**
+14. Which actor plays several roles in The Polar Express, including the conductor? — **Tom Hanks**
 
 ## Round 4: Badly Explained Plots (/ 15)
 
