@@ -10,7 +10,7 @@ Format is how teams answer, named as in the `Format:` line of `quiz.md`: `pictur
 | 2026-12-21 | 2 | The Big Birthday | multiple-choice | films with round-number anniversaries in 2026 (/15) |
 | 2026-12-21 | 3 | Christmas Films | open | Christmas films (/15) |
 | 2026-12-21 | 4 | Badly Explained Plots | open | name the film from a deliberately unhelpful summary (/15) |
-| 2026-12-21 | 5 | Auld Lang Syne | open | video of film clips, each with Auld Lang Syne played over it; name the film (/10)
+| 2026-12-21 | 5 | Auld Lang Syne | open | quick-fire video of film clips, every film has Auld Lang Syne in it; name the film (/10) |
 | 2026-12-21 | 6 | Movie Answer Smash | open | two or three film answers overlap into one phrase (/15) |
 | 2026-12-21 | 7 | Film General Knowledge | open | — (/15) |
 | 2026-09-24 | 1 | Henson's Creatures | picture | Jim Henson characters, on his 90th birthday |
